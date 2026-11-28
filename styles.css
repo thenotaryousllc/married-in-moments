@@ -880,3 +880,14 @@ html{scroll-padding-top:110px}
 .same-day a{color:var(--gold-deep);font-weight:700;text-decoration:underline;white-space:nowrap}
 /* WCAG 1.4.1: links inside body text are underlined so they do not rely on color alone (Nov 2026) */
 main p a:not([class]), main li a:not([class]){text-decoration:underline;text-underline-offset:2px}
+
+/* Nov 27, 2026: where each package happens (office vs. we travel) */
+.pkg .where{display:inline-block;margin:0 0 10px;padding:4px 12px;border-radius:999px;font-size:.72rem;white-space:nowrap;font-weight:700;letter-spacing:.4px;text-transform:uppercase;background:var(--cream-2);color:var(--ink)}
+.pkg .where.travel{background:var(--gold-deep);color:#fff}
+.where-box{max-width:980px;margin:0 auto 28px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px;padding:24px 26px}
+.where-box h2{font-size:1.6rem;margin:0 0 14px;text-align:center}
+.where-box .where-cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.where-box h3{font-size:1.15rem;margin:0 0 6px}
+.where-box p{margin:0;font-size:.95rem;color:var(--ink)}
+.where-box .wa-note{margin-top:16px;padding-top:14px;border-top:1px solid rgba(0,0,0,.08);font-size:.92rem}
+@media (max-width:720px){.where-box .where-cols{grid-template-columns:1fr}.where-box{padding:20px 18px}}

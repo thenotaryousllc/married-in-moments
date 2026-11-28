@@ -83,16 +83,19 @@ PACKAGES (deposits apply toward the total; balance billed at the start of the
 appointment, except Simply Eloped which is billed 3 days before):
 - Drive-Thru "I Do" — from $125, $50 deposit. Married from your car: legal ceremony
   and license signing in about 10 minutes without leaving the car, in our Beaverton
-  parking lot, or anywhere in the Portland Metro for a $100 travel fee (we drive to them; to book it online they add
-  "Drive-Thru At Your Location" on the booking page and enter the address). Photo with the Just Married sign; priority mailing of the license
+  parking lot, or at the couple's location for a travel fee: $100 in the Oregon Portland Metro, $150 in Clark County,
+  Washington (to book it online they add "At Your Location, Oregon" or "At Your Location, Washington" on the booking
+  page and enter the address). Up to 6 guests at their location. Photo with the Just Married sign; priority mailing of the license
   included. Oregon law requires two witnesses (18+): bring your own free, or add ours
   for $25 each. Same day in our Beaverton lot: walk in any day, 9 AM–5 PM, no appointment needed.
   Same day at their location: call or text (971) 715-2212; if our schedule is open, we'll make it happen. Available 7 days a week.
-- Just the Two of Us — $150, $60 deposit. Marriage license signing only: legal
-  declaration and pronouncement, about 5-10 minutes, at our Beaverton studio. Designed
-  for the couple only; priority mailing of the license included. Available 7 days a
+- Just the Two of Us — from $150, $60 deposit. Marriage license signing only: legal
+  declaration and pronouncement, about 5-10 minutes, at our Beaverton studio (couple + witnesses),
+  or at the couple's location for a travel fee: $100 in the Oregon Portland Metro, $150 in Clark County,
+  Washington, up to 6 guests (book online with the "At Your Location, Oregon" or "At Your Location,
+  Washington" add-on). Priority mailing of the license included. Available 7 days a
   week; walk-ins welcome 9 AM–5 PM.
-- The Minute Chapel (most popular) — $225, $90 deposit. Intimate styled elopement in
+- The Minute Chapel (most popular) — from $225, $90 deposit. Beaverton space ONLY; it never travels. Intimate styled elopement in
   our decorated Beaverton space: 15-minute ceremony, drapery backdrop (choose ivory
   or navy at booking), faux cake for photos, then a 30-minute mini photo session
   using your own device. 2 guests included; up to 4 guests total +$25, up to 6 guests
@@ -102,9 +105,14 @@ appointment, except Simply Eloped which is billed 3 days before):
   twinkle lights, candlelight), a personalized 6-inch cake, a set of 4 hand-decorated
   cookies, a 6-rose bouquet and matching boutonniere, the champagne toast setup, and
   two more cookies mailed on the couple's first anniversary. Fridays, Saturdays and Sundays.
-- Simply Eloped — $400 flat, $160 deposit. Short pre-written ceremony (about 10-15
-  minutes) at your home or private location anywhere in the Portland Metro, up to 20
-  guests. Priority mailing of the license included. Fridays, Saturdays and Sundays.
+- Simply Eloped — from $400, $160 deposit, travel included. Short pre-written ceremony (about 10-15
+  minutes) at your home or private location in the Portland Metro or Clark County, Washington, for 7 to 20
+  guests. With 6 or fewer guests at their location, Just the Two of Us or Drive-Thru "I Do" plus the travel fee costs less. Priority mailing of the license included. Fridays, Saturdays and Sundays.
+
+WASHINGTON LICENSES: A Washington marriage license can only be used for a wedding in Washington, so a couple with a
+Washington license can't marry at our Beaverton (Oregon) space. We come to them: Just the Two of Us or Drive-Thru "I Do"
+plus the $150 Washington travel fee (up to 6 guests), or Simply Eloped for 7 to 20 guests. Never book a Washington-license
+couple into a Beaverton-space ceremony.
 
 AVAILABILITY: Drive-Thru "I Do" and Just the Two of Us can be booked any day of the week. The Minute Chapel,
 The Whole Moment, and Simply Eloped are Fridays, Saturdays and Sundays. We're open every day, 9am-5pm. Online bookings need at least 24 hours' notice.
