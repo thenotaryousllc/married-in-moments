@@ -891,3 +891,44 @@ main p a:not([class]), main li a:not([class]){text-decoration:underline;text-und
 .where-box p{margin:0;font-size:.95rem;color:var(--ink)}
 .where-box .wa-note{margin-top:16px;padding-top:14px;border-top:1px solid rgba(0,0,0,.08);font-size:.92rem}
 @media (max-width:720px){.where-box .where-cols{grid-template-columns:1fr}.where-box{padding:20px 18px}}
+
+/* ===== Packages: horizontal cards (Option B) — Nov 30, 2026 =====
+   Photo on the left, details on the right. 2×2 on desktop, one horizontal
+   card per row on tablets, stacked (photo on top) on phones. Bolder type. */
+@media (min-width:600px){
+  .pkg-grid--four{grid-template-columns:minmax(0,1fr);max-width:760px;margin-inline:auto;gap:30px}
+  .pkg-grid--four .pkg{
+    display:grid;grid-template-columns:clamp(190px,34%,250px) minmax(0,1fr);
+    grid-template-rows:auto auto auto auto auto 1fr auto;
+    column-gap:28px;padding:0 28px 0 0;overflow:visible;text-align:left;
+    border:2px solid rgba(168,67,90,.22);
+  }
+  .pkg-grid--four .pkg.featured{border:3px solid var(--peach-deep)}
+  .pkg-grid--four .pkg > *:not(.pkg-photo):not(.tag){grid-column:2}
+  .pkg-grid--four .pkg .pkg-photo{
+    grid-column:1;grid-row:1 / 6;width:100%;height:100%;min-height:300px;aspect-ratio:auto;
+    margin:0;border-radius:calc(var(--radius) - 2px) 0 18px 0;
+  }
+  .pkg-grid--four .pkg > ul,.pkg-grid--four .pkg > .btn{grid-column:1 / -1 !important;margin-left:28px !important}
+  .pkg-grid--four .pkg > ul{margin-top:24px;columns:2 220px;column-gap:28px}
+  .pkg-grid--four .pkg > ul li{break-inside:avoid}
+  .pkg-grid--four .pkg .tag{left:calc(clamp(190px,34%,250px) + 28px);transform:none;top:-15px;font-size:.74rem}
+  .pkg-grid--four .pkg h3{font-size:2rem;font-weight:700;white-space:normal;margin:30px 0 10px;line-height:1.1}
+  .pkg-grid--four .pkg .where{justify-self:start;font-size:.78rem;font-weight:800;color:#3A1F29;padding:6px 14px}
+  .pkg-grid--four .pkg .where.travel{color:#fff}
+  .pkg-grid--four .pkg .blurb{min-height:0;color:var(--ink);font-size:1.04rem;font-weight:500;line-height:1.6;margin-top:4px}
+  .pkg-grid--four .pkg .price{font-size:2.9rem;color:var(--coral-deep);margin:16px 0 2px;line-height:1}
+  .pkg-grid--four .pkg .price small{font-size:.82rem;color:var(--ink);margin-top:6px}
+  .pkg-grid--four .pkg .price + p{color:var(--coral-deep) !important;font-weight:700 !important;font-size:1rem !important;margin-bottom:26px !important}
+  .pkg-grid--four .pkg ul{margin:14px 0 22px}
+  .pkg-grid--four .pkg ul li{font-size:.98rem;font-weight:500;margin-bottom:10px}
+  .pkg-grid--four .pkg .btn{justify-self:stretch;margin:0 0 28px;min-height:48px;font-weight:800}
+}
+@media (min-width:1100px){
+  .pkg-grid--four{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none;gap:30px}
+}
+@media (max-width:599px){
+  .pkg-grid--four .pkg h3{font-size:1.9rem;font-weight:700}
+  .pkg-grid--four .pkg .blurb{color:var(--ink);font-size:1.02rem;font-weight:500;min-height:0}
+  .pkg-grid--four .pkg .price{color:var(--coral-deep)}
+}
