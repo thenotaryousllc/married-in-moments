@@ -104,6 +104,16 @@
           <span class="bk-body"><span class="bk-eyebrow">We come to you &middot; 7&ndash;20 guests</span><span class="bk-name">Simply Eloped</span><span class="bk-line">A short, sweet ceremony at your location, Friday through Sunday.</span></span>
           <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$400</span><span class="bk-dep">$160 deposit</span></span>
         </button></li>
+        <li><button type="button" class="bk-card" data-pkg="renewal" aria-pressed="false">
+          <img src="images/vow-renewal.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:center 25%">
+          <span class="bk-body"><span class="bk-eyebrow">New &middot; Vow renewal &middot; No license needed</span><span class="bk-name">Vow Renewal</span><span class="bk-line">Renew your vows at our Beaverton space, any day. Up to 6 guests.</span></span>
+          <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$175</span><span class="bk-dep">$70 deposit</span></span>
+        </button></li>
+        <li><button type="button" class="bk-card" data-pkg="renewal-travel" aria-pressed="false">
+          <img src="images/vow-renewal.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:center 25%">
+          <span class="bk-body"><span class="bk-eyebrow">New &middot; Vow renewal &middot; We come to you</span><span class="bk-name">Vow Renewal at Your Location</span><span class="bk-line">Your home or favorite spot, Friday through Sunday. Up to 20 guests.</span></span>
+          <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$275</span><span class="bk-dep">$110 deposit</span></span>
+        </button></li>
       </ul>
     </div>
 
@@ -249,7 +259,9 @@
     'whole-moment':  {id:'98092671', name:'The Minute Chapel + The Whole Moment', total:449, dep:180, from:false, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
     'two-of-us':     {id:'97101286', name:'Just the Two of Us', total:150, dep:60,  from:true,  when:'at the start of your appointment', whenEs:'al inicio de su cita'},
     'drive-thru':    {id:'99724846', name:'Drive-Thru “I Do”', total:125, dep:50, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
-    'simply-eloped': {id:'97102371', name:'Simply Eloped', total:400, dep:160, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'}
+    'simply-eloped': {id:'97102371', name:'Simply Eloped', total:400, dep:160, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'},
+    'renewal':        {id:'101131849', name:'Vow Renewal', total:175, dep:70, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'renewal-travel': {id:'101131894', name:'Vow Renewal at Your Location', total:275, dep:110, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'}
   };
   var picker = document.getElementById('bkPicker'), step2 = document.getElementById('bkStep2');
   var frame = step2.querySelector('iframe'), sum = document.getElementById('bkSummary');
@@ -286,7 +298,9 @@
       'whole-moment':['Todo incluido · Mejor valor','La capilla decorada más pastel, galletas, rosas y el brindis con champán.'],
       'two-of-us':['Firma de licencia','¿Solo necesitan firmar la licencia? Listo en unos cinco minutos.'],
       'drive-thru':['Ceremonia en su auto','Se casan desde su auto. Ni siquiera tienen que bajarse.'],
-      'simply-eloped':['Vamos a ustedes · 7 a 20 invitados','Una ceremonia corta y especial en su lugar, de viernes a domingo.']};
+      'simply-eloped':['Vamos a ustedes · 7 a 20 invitados','Una ceremonia corta y especial en su lugar, de viernes a domingo.'],
+      'renewal':['Nuevo · Renovación de votos · Sin licencia','Renueven sus votos en nuestro espacio en Beaverton, cualquier día. Hasta 6 invitados.'],
+      'renewal-travel':['Nuevo · Renovación de votos · Vamos a ustedes','Su casa o su lugar favorito, de viernes a domingo. Hasta 20 invitados.']};
     cards.forEach(function(c){ var s = es[c.dataset.pkg]; if (!s) return;
       c.querySelector('.bk-eyebrow').textContent = s[0]; c.querySelector('.bk-line').textContent = s[1];
       c.querySelector('.bk-dep').textContent = c.querySelector('.bk-dep').textContent.replace('deposit','de depósito');

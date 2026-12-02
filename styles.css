@@ -1014,3 +1014,28 @@ main p a:not([class]), main li a:not([class]){text-decoration:underline;text-und
 }
 .reviews.reviews--two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:820px;margin-inline:auto}
 @media (max-width:700px){.reviews.reviews--two{grid-template-columns:1fr}}
+
+/* ===== Vow Renewals (Dec 2026) ===== */
+.renewal-sec{background:var(--white)}
+.renew{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:34px;align-items:start}
+.renew-photo{width:100%;height:auto;aspect-ratio:415/600;object-fit:cover;object-position:center 30%;border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.renew-body h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin:4px 0 10px}
+.renew-lede{font-size:1.08rem;color:var(--ink);margin:0 0 20px;max-width:620px}
+.renew-opts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.renew-opt{background:var(--cream);border:1px solid rgba(199,110,132,.25);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column}
+.renew-opt h3{font-size:1.3rem;margin:0 0 4px;line-height:1.25}
+.renew-opt .renew-where{font-size:.9rem;font-weight:600;color:var(--gold-deep);margin:0 0 10px}
+.renew-opt .renew-price{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.9rem;font-weight:700;color:var(--ink);margin:0 0 8px;line-height:1.1}
+.renew-opt .renew-price span{display:block;font-size:.95rem;font-weight:600;color:var(--gold-deep);font-family:'Montserrat',system-ui,sans-serif;margin-top:4px}
+.renew-opt p{margin:0 0 14px;color:var(--ink);font-size:.98rem;line-height:1.55}
+.renew-opt .btn{margin-top:auto;align-self:flex-start}
+.renew-note{margin:18px 0 0;color:var(--ink);font-size:.98rem;line-height:1.6}
+.renew-more{margin:12px 0 0}
+.renew-more a{color:var(--gold-deep);font-weight:800}
+.renew-faq{margin-top:22px}
+.renew-faq h3{font-size:1.15rem;margin:0 0 10px}
+.renew-faq dl{margin:0}
+.renew-faq dt{font-weight:700;color:var(--ink);margin:14px 0 4px}
+.renew-faq dd{margin:0;color:var(--ink);line-height:1.6}
+@media (max-width:820px){.renew{grid-template-columns:1fr;gap:22px}.renew-photo{max-width:420px;aspect-ratio:4/3;justify-self:center}}
+@media (max-width:620px){.renew-opts{grid-template-columns:1fr}}
