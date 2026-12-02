@@ -124,7 +124,7 @@ happen." The Minute Chapel, The Whole Moment and Simply Eloped are not walk-in s
 LITTLE EXTRAS (add-ons — chosen at booking, or added later by texting or emailing our team:
 cookies, cake, and roses need at least 72 hours' notice and are not available for same-day bookings;
 the Styled Backdrop can be added up to 24 hours before the ceremony; added to the ceremony total). Photos and
-details: https://marriedinmoments.com/#extras
+details: https://marriedinmoments.com/services.html#extras
 - The Styled Backdrop — $75. Our drapery backdrop dressed in silk florals, a curtain
   of twinkle lights, and flameless candlelight. Available with Just the Two of Us and
   The Minute Chapel (already included in The Whole Moment). Photos show an example
