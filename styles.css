@@ -948,7 +948,7 @@ main p a:not([class]), main li a:not([class]){text-decoration:underline;text-und
 .bk-card:focus-visible{outline:3px solid var(--peach-deep);outline-offset:3px}
 .bk-card[aria-pressed="true"]{border-color:var(--peach-deep);background:var(--cream)}
 .bk-card.is-featured{border-color:var(--peach)}
-.bk-thumb{width:84px;height:84px;object-fit:cover;border-radius:14px;display:block}
+.bk-thumb{width:84px;height:84px;object-fit:cover;object-position:center top;border-radius:14px;display:block}
 .bk-body{display:flex;flex-direction:column;gap:3px;min-width:0}
 .bk-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
 .bk-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;line-height:1.15}
