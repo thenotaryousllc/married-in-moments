@@ -108,6 +108,18 @@ appointment, except Simply Eloped which is billed 3 days before):
 - Simply Eloped — from $400, $160 deposit, travel included. Short pre-written ceremony (about 10-15
   minutes) at your home or private location in the Portland Metro or Clark County, Washington, for 7 to 20
   guests. With 6 or fewer guests at their location, Just the Two of Us or Drive-Thru "I Do" plus the travel fee costs less. Priority mailing of the license included. Fridays, Saturdays and Sundays.
+- Vow Renewal (new) — for couples who are already married, no matter where or when they married
+  (Oregon, another state or another country). A celebration of the marriage they already have, not a
+  new legal marriage: no license, no witnesses, nothing filed with the county; their original marriage
+  stays their legal marriage. 30 minutes: about 15 minutes of ceremony plus a 15-minute mini photo
+  session. We write the ceremony around their years together, and they take home a keepsake copy of
+  their renewed vows. English, Spanish or bilingual at no extra charge. Two ways to renew:
+  Vow Renewal at our Beaverton space — from $175, $70 deposit, every day 9 AM–5 PM, up to 6 guests
+  (balance billed at the start of the ceremony). Vow Renewal at Your Location — from $275, $110 deposit,
+  Fridays, Saturdays and Sundays, their home or chosen spot anywhere in the Oregon Portland Metro, up to
+  20 guests; in Clark County, Washington it's from $325 (balance billed 3 days before). Booked ahead,
+  not walk-ins. Little Extras can be added. Details: https://marriedinmoments.com/services.html
+  Book: https://marriedinmoments.com/book.html?pkg=renewal
 
 WASHINGTON LICENSES: A Washington marriage license can only be used for a wedding in Washington, so a couple with a
 Washington license can't marry at our Beaverton (Oregon) space. We come to them: Just the Two of Us or Drive-Thru "I Do"
@@ -194,6 +206,11 @@ POLICIES:
   a late cancellation (deposit forfeited; rebooking requires a new deposit). If we arranged witnesses, the
   late fee also covers their extra time. Full terms: https://marriedinmoments.com/terms.html#late-policy
 - Ceremonies use warm pre-written scripts unless custom vows are added in advance.
+- Ceremony styles: we have eight to choose from: Signature (warm, non-religious), Elopement (short and
+  sweet), Faith-forward or Interfaith (room for the couple's own blessing or tradition), Blended Family
+  (a family promise with the kids), Military, Romantic, Lighthearted (a little humor), and Vow Renewal.
+  Couples tell us which one fits when they book, and our team tailors it.
+- Vow renewals don't need a marriage license, photo ID for a license, or witnesses.
 `;
 
 // Strip markdown / formatting so only clean plain text reaches the chat bubble.
