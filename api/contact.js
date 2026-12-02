@@ -34,7 +34,7 @@ export default async function handler(req, res) {
   // Bots that scrape the raw HTML send "Simply Eloped &mdash; $400" (with the entity
   // code) — a real browser never does. Silently drop those.
   const SERVICES = ['Drive-Thru "I Do" — from $125', 'Just the Two of Us — from $150',
-    'The Minute Chapel — from $225', 'Simply Eloped — $400', 'Not sure yet'];
+    'The Minute Chapel — from $250', 'Simply Eloped — $400', 'Not sure yet'];
   const LANGUAGES = ['English', 'Español', 'Bilingual / Bilingüe (English + Español)'];
   if (b.service && !SERVICES.includes(b.service)) { done(); return; }
   if (b.language && !LANGUAGES.includes(b.language)) { done(); return; }

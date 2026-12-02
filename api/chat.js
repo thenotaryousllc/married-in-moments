@@ -95,12 +95,12 @@ appointment, except Simply Eloped which is billed 3 days before):
   Washington, up to 6 guests (book online with the "At Your Location, Oregon" or "At Your Location,
   Washington" add-on). Priority mailing of the license included. Available 7 days a
   week; walk-ins welcome 9 AM–5 PM.
-- The Minute Chapel (most popular) — from $225, $90 deposit. Beaverton space ONLY; it never travels. Intimate styled elopement in
+- The Minute Chapel (most popular) — from $250, $100 deposit. Beaverton space ONLY; it never travels. Intimate styled elopement in
   our decorated Beaverton space: 15-minute ceremony, drapery backdrop (choose ivory
   or navy at booking), faux cake for photos, then a 30-minute mini photo session
   using your own device. 2 guests included; up to 4 guests total +$25, up to 6 guests
   total +$50. Priority mailing of the license included. Fridays, Saturdays and Sundays.
-- The Minute Chapel + The Whole Moment (best value) — $424, $170 deposit. The Minute
+- The Minute Chapel + The Whole Moment (best value) — $449, $180 deposit. The Minute
   Chapel with the whole celebration built in: The Styled Backdrop (silk florals,
   twinkle lights, candlelight), a personalized 6-inch cake, a set of 4 hand-decorated
   cookies, a 6-rose bouquet and matching boutonniere, the champagne toast setup, and
@@ -147,7 +147,7 @@ details: https://marriedinmoments.com/#extras
   separately). The Whole Moment $199 (Styled Backdrop + cake + set of 4 cookies +
   6-rose bouquet + boutonniere + anniversary cookies; $226 separately) — available
   as an add-on to Just the Two of Us or The Minute Chapel, or booked as the
-  "Minute Chapel + The Whole Moment" package at $424. Upgrade the bundle bouquet to
+  "Minute Chapel + The Whole Moment" package at $449. Upgrade the bundle bouquet to
   12 roses for $20.
 - Classic $25 add-ons: additional guests (per package limits), keepsake marriage
   certificate (commemorative only), custom vows (written in advance; may be in
