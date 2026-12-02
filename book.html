@@ -65,32 +65,61 @@
   <div class="wrap">
     <span class="script" style="font-size:2rem" id="bkScript">Save your date</span>
     <h1 id="bkTitle">Book Your Ceremony</h1>
-    <p id="bkLead">Choose your date and time below to reserve your ceremony in minutes. Online bookings need at least 24 hours&rsquo; notice.</p>
+    <p id="bkLead">Pick your ceremony, choose a time, and reserve it in minutes. Online bookings need at least 24 hours&rsquo; notice.</p>
   </div>
 </section>
 
 <section class="section" style="background:var(--cream-2)">
   <div class="wrap">
 
-    <aside class="same-day" id="sameDay" style="margin:0 auto 28px" aria-label="Same-day weddings">
-      <div><h2>Want to get married today?</h2><p>Walk in any day, 9 AM&ndash;5 PM, to our Beaverton space for Just the Two of Us or Drive-Thru &ldquo;I Do.&rdquo; No appointment needed.</p></div>
-      <div><h2>Want us to come to you?</h2><p>Book 24 hours ahead. Need it sooner? Call or text us at <a href="tel:+19717152212">(971) 715-2212</a>. If our schedule is open, we&rsquo;ll make it happen.</p></div>
-    </aside>
+    <!-- Dec 2, 2026: branded package picker. Couples choose here; the Acuity calendar below
+         opens straight to that package (appointmentType), so the stock Acuity list never shows. -->
+    <div class="bk-picker" id="bkPicker">
+      <p class="bk-step" id="bkStep1">Step 1 of 2</p>
+      <h2 class="bk-h" id="bkPickTitle">Which ceremony is yours?</h2>
+      <p class="bk-sub" id="bkPickSub">Pick one, then choose your time and pay your deposit. It takes about three minutes.</p>
+      <ul class="bk-list" role="list">
+        <li><button type="button" class="bk-card is-featured" data-pkg="minute-chapel" aria-pressed="false">
+          <img src="images/couple-samesex-women.jpg" alt="" class="bk-thumb" loading="lazy">
+          <span class="bk-body"><span class="bk-eyebrow">Styled elopement &middot; Most popular</span><span class="bk-name">The Minute Chapel</span><span class="bk-line">A short, styled ceremony in our decorated Beaverton space, with a mini photo session.</span></span>
+          <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$250</span><span class="bk-dep">$100 deposit</span></span>
+        </button></li>
+        <li><button type="button" class="bk-card" data-pkg="whole-moment" aria-pressed="false">
+          <img src="images/couple-black.jpg" alt="" class="bk-thumb" loading="lazy">
+          <span class="bk-body"><span class="bk-eyebrow">Everything included &middot; Best value</span><span class="bk-name">The Minute Chapel + The Whole Moment</span><span class="bk-line">The styled chapel plus cake, cookies, roses, and the champagne toast.</span></span>
+          <span class="bk-price"><span class="bk-from">total</span><span class="bk-amt">$449</span><span class="bk-dep">$180 deposit</span></span>
+        </button></li>
+        <li><button type="button" class="bk-card" data-pkg="two-of-us" aria-pressed="false">
+          <img src="images/couple-white.jpg" alt="" class="bk-thumb" loading="lazy">
+          <span class="bk-body"><span class="bk-eyebrow">License signing</span><span class="bk-name">Just the Two of Us</span><span class="bk-line">Just need the license signed? Done in about five minutes.</span></span>
+          <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$150</span><span class="bk-dep">$60 deposit</span></span>
+        </button></li>
+        <li><button type="button" class="bk-card" data-pkg="drive-thru" aria-pressed="false">
+          <img src="images/drive-thru.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:58% center">
+          <span class="bk-body"><span class="bk-eyebrow">Curbside ceremony</span><span class="bk-name">Drive-Thru &ldquo;I&nbsp;Do&rdquo;</span><span class="bk-line">Married from your car. You don&rsquo;t even have to get out.</span></span>
+          <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$125</span><span class="bk-dep">$50 deposit</span></span>
+        </button></li>
+        <li><button type="button" class="bk-card" data-pkg="simply-eloped" aria-pressed="false">
+          <img src="images/couple-eloped.jpg" alt="" class="bk-thumb" loading="lazy">
+          <span class="bk-body"><span class="bk-eyebrow">We come to you &middot; 7&ndash;20 guests</span><span class="bk-name">Simply Eloped</span><span class="bk-line">A short, sweet ceremony at your location, Friday through Sunday.</span></span>
+          <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$400</span><span class="bk-dep">$160 deposit</span></span>
+        </button></li>
+      </ul>
+    </div>
 
-<aside class="where-box" id="whereBox" aria-labelledby="whereTitle">
-      <h2 id="whereTitle">Where does your ceremony happen?</h2>
-      <div class="where-cols">
-        <div><h3>At our Beaverton space</h3><p><strong>Just the Two of Us</strong> (from $150), <strong>The Minute Chapel</strong> (from $250) and <strong>Drive-Thru &ldquo;I Do&rdquo;</strong> (from $125) all happen at 20001 SW Tualatin Valley Hwy, Beaverton. The Minute Chapel is available at our space only.</p></div>
-        <div><h3>We come to you</h3><p><strong>Quick and legal:</strong> Just the Two of Us or Drive-Thru &ldquo;I Do&rdquo; at your home or chosen spot, for the package price plus travel: <strong>$100 in the Oregon Portland Metro, $150 in Clark County, Washington</strong>. Up to 6 guests.</p><p style="margin-top:10px"><strong>A full ceremony:</strong> <strong>Simply Eloped</strong> (from $400, Friday&ndash;Sunday, travel included) for 7 to 20 guests.</p></div>
+    <div class="bk-step2" id="bkStep2">
+      <div class="bk-step2-head">
+        <div>
+          <p class="bk-step" id="bkStep2Label">Step 2 of 2</p>
+          <h2 class="bk-h" id="bkStep2Title" tabindex="-1">Pick your day and time</h2>
+        </div>
+        <button type="button" class="bk-change" id="bkChange">Change package</button>
       </div>
-      <p class="wa-note"><strong>Have a Washington marriage license?</strong> A Washington license can only be used for a wedding in Washington, so your ceremony can&rsquo;t take place at our Oregon space. We come to you instead: Just the Two of Us or Drive-Thru &ldquo;I Do&rdquo; plus the $150 Washington travel fee, or Simply Eloped for more than 6 guests. Questions? Call or text <a href="tel:+19717152212" style="color:var(--gold-deep);font-weight:700">(971) 715-2212</a>.</p>
-    </aside>
-
+      <div class="bk-summary" id="bkSummary" aria-live="polite"></div>
     <div class="lang-note" id="langNote">
       <strong>Ceremony in Spanish or bilingual?</strong> When the booking form asks <strong>&ldquo;Ceremony language / Idioma de la ceremonia,&rdquo;</strong> choose <em>Espa&ntilde;ol</em> or <em>Biling&uuml;e</em>. Same packages, same pricing.
       <span lang="es" style="display:block;margin-top:6px;color:var(--ink-soft);font-size:.9rem">Para una ceremonia en espa&ntilde;ol o biling&uuml;e, elijan <em>Espa&ntilde;ol</em> o <em>Biling&uuml;e</em> en la pregunta &ldquo;Idioma de la ceremonia&rdquo;. &iquest;Prefieren reservar por tel&eacute;fono? <a href="tel:+19717152212" style="color:var(--gold-deep);font-weight:700">(971) 715-2212</a>. <a href="oficiante-de-bodas-en-espanol.html" style="color:var(--gold-deep);font-weight:700">M&aacute;s informaci&oacute;n en espa&ntilde;ol</a>.</span>
     </div>
-
     <div class="acuity-embed">
       <iframe src="https://app.acuityscheduling.com/schedule.php?owner=40142400" title="Schedule your Married In Moments ceremony" width="100%" height="800" frameborder="0"></iframe>
       <script src="https://embed.acuityscheduling.com/js/embed.js" type="text/javascript"></script>
@@ -103,6 +132,22 @@
       }); })();
       </script>
     </div>
+    </div>
+
+    <aside class="same-day" id="sameDay" style="margin:0 auto 28px" aria-label="Same-day weddings">
+      <div><h2>Want to get married today?</h2><p>Walk in any day, 9 AM&ndash;5 PM, to our Beaverton space for Just the Two of Us or Drive-Thru &ldquo;I Do.&rdquo; No appointment needed.</p></div>
+      <div><h2>Want us to come to you?</h2><p>Book 24 hours ahead. Need it sooner? Call or text us at <a href="tel:+19717152212">(971) 715-2212</a>. If our schedule is open, we&rsquo;ll make it happen.</p></div>
+    </aside>
+
+    <aside class="where-box" id="whereBox" aria-labelledby="whereTitle">
+      <h2 id="whereTitle">Where does your ceremony happen?</h2>
+      <div class="where-cols">
+        <div><h3>At our Beaverton space</h3><p><strong>Just the Two of Us</strong> (from $150), <strong>The Minute Chapel</strong> (from $250) and <strong>Drive-Thru &ldquo;I Do&rdquo;</strong> (from $125) all happen at 20001 SW Tualatin Valley Hwy, Beaverton. The Minute Chapel is available at our space only.</p></div>
+        <div><h3>We come to you</h3><p><strong>Quick and legal:</strong> Just the Two of Us or Drive-Thru &ldquo;I Do&rdquo; at your home or chosen spot, for the package price plus travel: <strong>$100 in the Oregon Portland Metro, $150 in Clark County, Washington</strong>. Up to 6 guests.</p><p style="margin-top:10px"><strong>A full ceremony:</strong> <strong>Simply Eloped</strong> (from $400, Friday&ndash;Sunday, travel included) for 7 to 20 guests.</p></div>
+      </div>
+      <p class="wa-note"><strong>Have a Washington marriage license?</strong> A Washington license can only be used for a wedding in Washington, so your ceremony can&rsquo;t take place at our Oregon space. We come to you instead: Just the Two of Us or Drive-Thru &ldquo;I Do&rdquo; plus the $150 Washington travel fee, or Simply Eloped for more than 6 guests. Questions? Call or text <a href="tel:+19717152212" style="color:var(--gold-deep);font-weight:700">(971) 715-2212</a>.</p>
+    </aside>
+
 
     <!-- I-Do checklist (dress partner: Janelle James Boutique) -->
     <div class="ido-check" id="idoCheck">
@@ -177,7 +222,7 @@
   var t = function(id, html){ var el = document.getElementById(id); if (el) el.innerHTML = html; };
   t('bkScript', 'Reserven su fecha');
   t('bkTitle', 'Reservar su Ceremonia');
-  t('bkLead', 'Elijan su fecha y hora abajo para reservar su ceremonia en minutos. Las reservas en l&iacute;nea requieren al menos 24 horas de anticipaci&oacute;n.');
+  t('bkLead', 'Elijan su ceremonia y su hora, y resérvenla en minutos. Las reservas en l&iacute;nea requieren al menos 24 horas de anticipaci&oacute;n.');
   t('langNote', '<strong>Ceremonia en espa&ntilde;ol o biling&uuml;e:</strong> en el formulario de reserva (en ingl&eacute;s), busquen la pregunta <strong>&ldquo;Ceremony language / Idioma de la ceremonia&rdquo;</strong> y elijan <em>Espa&ntilde;ol</em> o <em>Biling&uuml;e</em>. Mismos paquetes, mismos precios.' +
     '<span style="display:block;margin-top:6px;color:var(--ink-soft);font-size:.9rem">&iquest;Prefieren reservar por tel&eacute;fono o mensaje de texto? <a href="tel:+19717152212" style="color:var(--gold-deep);font-weight:700">(971) 715-2212</a> &middot; <a href="oficiante-de-bodas-en-espanol.html" style="color:var(--gold-deep);font-weight:700">Volver a Bodas en Espa&ntilde;ol</a></span>');
   t('sameDay', '<div><h2>&iquest;Quieren casarse hoy?</h2><p>Vengan sin cita a nuestro espacio en Beaverton, todos los d&iacute;as de 9 AM a 5 PM, para Just the Two of Us o Drive-Thru &ldquo;I Do&rdquo;.</p></div><div><h2>&iquest;Prefieren que vayamos a ustedes?</h2><p>Reserven con 24 horas de anticipaci&oacute;n. &iquest;Lo necesitan antes? Ll&aacute;mennos o env&iacute;ennos un mensaje de texto al <a href="tel:+19717152212">(971) 715-2212</a>. Si nuestro calendario lo permite, lo hacemos posible.</p></div>');
@@ -192,6 +237,64 @@
     '<li class="hl"><span class="ic-box" aria-hidden="true"></span><div><strong>Encontrar el vestido</strong><span class="ic-sub">Nuestra boutique local favorita: <a href="https://www.instagram.com/janellejamesboutique/" target="_blank" rel="noopener">Janelle James Boutique<span class="sr-only"> en Instagram (se abre en una pesta&ntilde;a nueva)</span></a> en The Streets of Tanasbourne.</span></div></li>' +
     '<li><span class="ic-box" aria-hidden="true"></span><div><strong>Agregar los detalles dulces</strong><span class="ic-sub">Pastel, galletas, rosas y el Styled Backdrop. <a href="index.html#extras">Ver los extras</a></span></div></li>' +
     '</ol>');
+})();
+</script>
+<script>
+/* Dec 2, 2026: package picker -> Acuity calendar for that package only. */
+(function(){
+  var ES = new URLSearchParams(location.search).get('idioma') === 'es';
+  var OWNER = '40142400';
+  var P = {
+    'minute-chapel': {id:'97101564', name:'The Minute Chapel', total:250, dep:100, from:true,  when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'whole-moment':  {id:'98092671', name:'The Minute Chapel + The Whole Moment', total:449, dep:180, from:false, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'two-of-us':     {id:'97101286', name:'Just the Two of Us', total:150, dep:60,  from:true,  when:'at the start of your appointment', whenEs:'al inicio de su cita'},
+    'drive-thru':    {id:'99724846', name:'Drive-Thru “I Do”', total:125, dep:50, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
+    'simply-eloped': {id:'97102371', name:'Simply Eloped', total:400, dep:160, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'}
+  };
+  var picker = document.getElementById('bkPicker'), step2 = document.getElementById('bkStep2');
+  var frame = step2.querySelector('iframe'), sum = document.getElementById('bkSummary');
+  var title = document.getElementById('bkStep2Title'), cards = picker.querySelectorAll('.bk-card');
+  step2.hidden = true;               // JS on: hide the stock list until a package is chosen
+  function money(n){ return '$' + n; }
+  function choose(slug, focus){
+    var p = P[slug]; if (!p) return;
+    cards.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.pkg === slug ? 'true' : 'false'); });
+    frame.src = 'https://app.acuityscheduling.com/schedule.php?owner=' + OWNER + '&appointmentType=' + p.id;
+    frame.title = (ES ? 'Calendario para ' : 'Calendar for ') + p.name;
+    var bal = p.total - p.dep;
+    sum.innerHTML = ES
+      ? '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (desde)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Hoy</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Saldo</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Su depósito se aplica a su total. El saldo se cobra ' + p.whenEs + '.</p>'
+      : '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (from)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Due today</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Balance</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Your deposit goes toward your total. The balance is billed ' + p.when + '.</p>';
+    picker.hidden = true; step2.hidden = false;
+    try { history.replaceState(null, '', location.pathname + '?' + (ES ? 'idioma=es&' : '') + 'pkg=' + slug); } catch(e){}
+    try { if (window.posthog && posthog.capture) posthog.capture('package_selected', { package: slug, page: location.pathname }); } catch(e){}
+    if (focus) { step2.scrollIntoView({behavior:'smooth', block:'start'}); title.focus({preventScroll:true}); }
+  }
+  cards.forEach(function(c){ c.addEventListener('click', function(){ choose(c.dataset.pkg, true); }); });
+  document.getElementById('bkChange').addEventListener('click', function(){
+    step2.hidden = true; picker.hidden = false;
+    try { history.replaceState(null, '', location.pathname + (ES ? '?idioma=es' : '')); } catch(e){}
+    picker.scrollIntoView({behavior:'smooth', block:'start'});
+    var on = picker.querySelector('[aria-pressed="true"]') || cards[0]; on.focus({preventScroll:true});
+  });
+  if (ES) {
+    var t = function(id, h){ var el = document.getElementById(id); if (el) el.innerHTML = h; };
+    t('bkStep1', 'Paso 1 de 2'); t('bkPickTitle', '¿Cuál ceremonia es la suya?');
+    t('bkPickSub', 'Elijan una, luego su hora, y paguen su depósito. Toma unos tres minutos.');
+    t('bkStep2Label', 'Paso 2 de 2'); t('bkStep2Title', 'Elijan su día y hora'); t('bkChange', 'Cambiar paquete');
+    var es = {'minute-chapel':['Elopement decorado · El más popular','Una ceremonia corta y decorada en nuestro espacio en Beaverton, con mini sesión de fotos.'],
+      'whole-moment':['Todo incluido · Mejor valor','La capilla decorada más pastel, galletas, rosas y el brindis con champán.'],
+      'two-of-us':['Firma de licencia','¿Solo necesitan firmar la licencia? Listo en unos cinco minutos.'],
+      'drive-thru':['Ceremonia en su auto','Se casan desde su auto. Ni siquiera tienen que bajarse.'],
+      'simply-eloped':['Vamos a ustedes · 7 a 20 invitados','Una ceremonia corta y especial en su lugar, de viernes a domingo.']};
+    cards.forEach(function(c){ var s = es[c.dataset.pkg]; if (!s) return;
+      c.querySelector('.bk-eyebrow').textContent = s[0]; c.querySelector('.bk-line').textContent = s[1];
+      c.querySelector('.bk-dep').textContent = c.querySelector('.bk-dep').textContent.replace('deposit','de depósito');
+      var f = c.querySelector('.bk-from'); f.textContent = f.textContent === 'from' ? 'desde' : 'total'; });
+    picker.lang = 'es'; step2.lang = 'es';
+  }
+  var pre = new URLSearchParams(location.search).get('pkg');
+  if (pre && P[pre]) choose(pre, false);
 })();
 </script>
 <script src="main.js"></script>

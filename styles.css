@@ -932,3 +932,53 @@ main p a:not([class]), main li a:not([class]){text-decoration:underline;text-und
   .pkg-grid--four .pkg .blurb{color:var(--ink);font-size:1.02rem;font-weight:500;min-height:0}
   .pkg-grid--four .pkg .price{color:var(--coral-deep)}
 }
+
+/* ===== Booking package picker (Dec 2, 2026) ===== */
+.bk-picker,.bk-step2{max-width:820px;margin:0 auto 36px}
+.bk-picker[hidden],.bk-step2[hidden]{display:none}
+.bk-step{font-family:'Montserrat',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin:0 0 6px}
+.bk-h{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,4.5vw,2.75rem);line-height:1.1;margin:0 0 10px;color:var(--ink)}
+.bk-h:focus{outline:none}
+.bk-h:focus-visible{outline:3px solid var(--peach-deep);outline-offset:4px;border-radius:4px}
+.bk-picker .bk-h::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--peach);margin-top:12px}
+.bk-sub{color:var(--ink-soft);margin:0 0 22px}
+.bk-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.bk-card{width:100%;display:grid;grid-template-columns:84px 1fr auto;gap:18px;align-items:center;text-align:left;background:#fff;border:1.5px solid rgba(67,50,58,.14);border-radius:var(--radius);padding:14px 22px 14px 14px;cursor:pointer;font:inherit;color:var(--ink);box-shadow:var(--shadow-sm);transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;min-height:44px}
+.bk-card:hover{transform:translateY(-2px);border-color:var(--peach-deep);box-shadow:var(--shadow)}
+.bk-card:focus-visible{outline:3px solid var(--peach-deep);outline-offset:3px}
+.bk-card[aria-pressed="true"]{border-color:var(--peach-deep);background:var(--cream)}
+.bk-card.is-featured{border-color:var(--peach)}
+.bk-thumb{width:84px;height:84px;object-fit:cover;border-radius:14px;display:block}
+.bk-body{display:flex;flex-direction:column;gap:3px;min-width:0}
+.bk-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
+.bk-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;font-weight:700;line-height:1.15}
+.bk-line{font-size:.92rem;color:var(--ink-soft);line-height:1.45}
+.bk-price{display:flex;flex-direction:column;align-items:flex-end;white-space:nowrap}
+.bk-from{font-size:.78rem;color:var(--ink-soft)}
+.bk-amt{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.9rem;font-weight:700;line-height:1;color:var(--ink)}
+.bk-dep{font-size:.8rem;font-weight:600;color:var(--gold-deep);margin-top:4px}
+.bk-step2-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.bk-change{background:none;border:1.5px solid var(--peach-deep);color:var(--peach-deep);border-radius:999px;padding:10px 18px;font:600 .9rem 'Montserrat',sans-serif;cursor:pointer;min-height:44px}
+.bk-change:hover{background:var(--peach-deep);color:#fff}
+.bk-change:focus-visible{outline:3px solid var(--peach-deep);outline-offset:3px}
+.bk-summary{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:18px 22px;margin-bottom:18px}
+.bk-sum-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.4rem;font-weight:700;margin-bottom:10px}
+.bk-summary dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 10px}
+.bk-summary dl div{background:var(--cream);border-radius:12px;padding:10px 12px}
+.bk-summary dl .bk-due{background:var(--peach-soft)}
+.bk-summary dt{font-size:.75rem;font-weight:600;color:var(--ink-soft)}
+.bk-summary dd{margin:2px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:700;color:var(--ink)}
+.bk-summary p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.bk-step2 .lang-note{margin:0 0 18px;max-width:none;text-align:left;font-size:.86rem;padding:12px 16px}
+.bk-step2 .lang-note span{font-size:.82rem!important}
+@media (max-width:600px){
+  .bk-card{grid-template-columns:64px 1fr;padding:12px 14px 12px 12px;gap:12px}
+  .bk-thumb{width:64px;height:64px;border-radius:12px;grid-row:1 / span 2}
+  .bk-price{grid-column:2;flex-direction:row;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .bk-name{font-size:1.3rem}
+  .bk-amt{font-size:1.5rem}
+  .bk-dep{margin-top:0}
+  .bk-summary dl{grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .bk-summary dl div{padding:8px}
+  .bk-summary dd{font-size:1.3rem}
+}
