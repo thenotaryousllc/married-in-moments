@@ -1077,3 +1077,11 @@ details.extras-more[open] > summary{margin-bottom:34px}
 details.extras-more > .eyebrow,details.extras-more > h3,details.extras-more > .extras-note{text-align:center}
 .renew-opt .btn{align-self:stretch;margin-top:auto}
 .renew-faq h3.was-h4{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:700;text-transform:none;letter-spacing:0;color:var(--ink);margin:0 0 8px}
+
+/* Dec 2, 2026: "Where does your ceremony happen?" box easier to read */
+.where-box{padding:30px 34px}
+.where-box h2{font-size:clamp(1.8rem,3vw,2.2rem);margin-bottom:20px}
+.where-box h3{font-size:1.45rem;font-weight:700;color:var(--ink);margin:0 0 8px}
+.where-box p{font-size:1.06rem;line-height:1.7;font-weight:500;color:var(--ink)}
+.where-box .wa-note{font-size:1.04rem;line-height:1.7;font-weight:500;color:var(--ink);margin-top:20px;padding-top:18px;border-top:1px solid rgba(168,67,90,.25)}
+@media (max-width:720px){.where-box{padding:22px 18px}.where-box .where-cols{gap:18px}}
