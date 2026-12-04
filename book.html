@@ -78,6 +78,33 @@
       <p class="bk-step" id="bkStep1">Step 1 of 2</p>
       <h2 class="bk-h" id="bkPickTitle">Which ceremony is yours?</h2>
       <p class="bk-sub" id="bkPickSub">Pick one, then choose your time and pay your deposit. It takes about three minutes.</p>
+      <div class="bk-nye" id="bkNye" data-until="2027-01-02T08:00:00Z">
+        <h3 class="bk-group" id="bkNyeTitle">New Year&rsquo;s Eve &amp; New Year&rsquo;s Day</h3>
+        <p class="bk-group-note" id="bkNyeNote">Thursday, Dec 31, 9 AM&ndash;7:15 PM &middot; Friday, Jan 1, 12&ndash;5 PM &middot; Beaverton space only, holiday pricing.</p>
+        <ul class="bk-list" role="list" aria-labelledby="bkNyeTitle">
+          <li><button type="button" class="bk-card" data-pkg="nye-drive-thru" aria-pressed="false">
+            <img src="images/drive-thru.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:58% center">
+            <span class="bk-body"><span class="bk-eyebrow">Holiday &middot; Curbside ceremony</span><span class="bk-name">Drive-Thru &ldquo;I&nbsp;Do&rdquo;</span><span class="bk-line">Married from your car in our Beaverton lot.</span></span>
+            <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$175</span><span class="bk-dep">$70 deposit</span></span>
+          </button></li>
+          <li><button type="button" class="bk-card" data-pkg="nye-two-of-us" aria-pressed="false">
+            <img src="images/couple-white.jpg" alt="" class="bk-thumb" loading="lazy">
+            <span class="bk-body"><span class="bk-eyebrow">Holiday &middot; License signing</span><span class="bk-name">Just the Two of Us</span><span class="bk-line">The legal signing and pronouncement, done in about five minutes.</span></span>
+            <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$200</span><span class="bk-dep">$80 deposit</span></span>
+          </button></li>
+          <li><button type="button" class="bk-card" data-pkg="nye-renewal" aria-pressed="false">
+            <img src="images/vow-renewal.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:center 25%">
+            <span class="bk-body"><span class="bk-eyebrow">Holiday &middot; Vow renewal &middot; No license needed</span><span class="bk-name">Vow Renewal</span><span class="bk-line">A short ceremony plus a mini photo session. Up to 6 guests.</span></span>
+            <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$225</span><span class="bk-dep">$90 deposit</span></span>
+          </button></li>
+          <li><button type="button" class="bk-card" data-pkg="nye-minute-chapel" aria-pressed="false">
+            <img src="images/couple-samesex-women.jpg" alt="" class="bk-thumb" loading="lazy">
+            <span class="bk-body"><span class="bk-eyebrow">Holiday &middot; Styled elopement</span><span class="bk-name">The Minute Chapel</span><span class="bk-line">A short ceremony in our decorated space, with a mini photo session.</span></span>
+            <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$325</span><span class="bk-dep">$130 deposit</span></span>
+          </button></li>
+        </ul>
+        <h3 class="bk-group" id="bkAllYear">Every other day of the year</h3>
+      </div>
       <ul class="bk-list" role="list">
         <li><button type="button" class="bk-card" data-pkg="drive-thru" aria-pressed="false">
           <img src="images/drive-thru.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:58% center">
@@ -261,12 +288,18 @@
     'drive-thru':    {id:'99724846', name:'Drive-Thru “I Do”', total:125, dep:50, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
     'simply-eloped': {id:'97102371', name:'Simply Eloped', total:400, dep:160, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'},
     'renewal':        {id:'101131849', name:'Vow Renewal', total:175, dep:70, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'nye-drive-thru':    {id:'101200985', name:'Drive-Thru “I Do” (New Year’s Eve & Day)', total:175, dep:70, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
+    'nye-two-of-us':     {id:'101200949', name:'Just the Two of Us (New Year’s Eve & Day)', total:200, dep:80, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
+    'nye-renewal':       {id:'101201078', name:'Vow Renewal (New Year’s Eve & Day)', total:225, dep:90, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'nye-minute-chapel': {id:'101201025', name:'The Minute Chapel (New Year’s Eve & Day)', total:325, dep:130, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
     'renewal-travel': {id:'101131894', name:'Vow Renewal at Your Location', total:275, dep:110, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'}
   };
   var picker = document.getElementById('bkPicker'), step2 = document.getElementById('bkStep2');
   var frame = step2.querySelector('iframe'), sum = document.getElementById('bkSummary');
   var title = document.getElementById('bkStep2Title'), cards = picker.querySelectorAll('.bk-card');
   step2.hidden = true;               // JS on: hide the stock list until a package is chosen
+  var nye = document.getElementById('bkNye');  // holiday group removes itself after Jan 1, 2027
+  if (nye && Date.now() > Date.parse(nye.dataset.until)) { nye.parentNode.removeChild(nye); cards = picker.querySelectorAll('.bk-card'); }
   function money(n){ return '$' + n; }
   function choose(slug, focus){
     var p = P[slug]; if (!p) return;
@@ -300,7 +333,14 @@
       'drive-thru':['Ceremonia en su auto','Se casan desde su auto. Ni siquiera tienen que bajarse.'],
       'simply-eloped':['Vamos a ustedes · 7 a 20 invitados','Una ceremonia corta y especial en su lugar, de viernes a domingo.'],
       'renewal':['Nuevo · Renovación de votos · Sin licencia','Renueven sus votos en nuestro espacio en Beaverton, cualquier día. Hasta 6 invitados.'],
-      'renewal-travel':['Nuevo · Renovación de votos · Vamos a ustedes','Su casa o su lugar favorito, de viernes a domingo. Hasta 20 invitados.']};
+      'renewal-travel':['Nuevo · Renovación de votos · Vamos a ustedes','Su casa o su lugar favorito, de viernes a domingo. Hasta 20 invitados.'],
+      'nye-drive-thru':['Feriado · Ceremonia en su auto','Se casan desde su auto en nuestro estacionamiento en Beaverton.'],
+      'nye-two-of-us':['Feriado · Firma de licencia','La firma legal y la declaración, en unos cinco minutos.'],
+      'nye-renewal':['Feriado · Renovación de votos · Sin licencia','Una ceremonia corta más una mini sesión de fotos. Hasta 6 invitados.'],
+      'nye-minute-chapel':['Feriado · Elopement decorado','Una ceremonia corta en nuestro espacio decorado, con mini sesión de fotos.']};
+    t('bkNyeTitle', 'Víspera de Año Nuevo y Día de Año Nuevo');
+    t('bkNyeNote', 'Jueves 31 de diciembre, 9 AM–7:15 PM · Viernes 1 de enero, 12–5 PM · Solo en nuestro espacio en Beaverton, con precios de feriado.');
+    t('bkAllYear', 'Todos los demás días del año');
     cards.forEach(function(c){ var s = es[c.dataset.pkg]; if (!s) return;
       c.querySelector('.bk-eyebrow').textContent = s[0]; c.querySelector('.bk-line').textContent = s[1];
       c.querySelector('.bk-dep').textContent = c.querySelector('.bk-dep').textContent.replace('deposit','de depósito');

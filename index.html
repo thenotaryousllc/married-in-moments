@@ -61,6 +61,11 @@
       "closes": "17:00"
     }
   ],
+  "specialOpeningHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "validFrom": "2026-12-25", "validThrough": "2026-12-25", "opens": "00:00", "closes": "00:00"},
+    {"@type": "OpeningHoursSpecification", "validFrom": "2026-12-31", "validThrough": "2026-12-31", "opens": "09:00", "closes": "19:15"},
+    {"@type": "OpeningHoursSpecification", "validFrom": "2027-01-01", "validThrough": "2027-01-01", "opens": "12:00", "closes": "17:00"}
+  ],
   "geo": {
     "@type": "GeoCoordinates",
     "latitude": 45.4958333,
@@ -243,6 +248,57 @@
 </section>
 
 
+
+<!-- ===== New Year's Eve + New Year's Day 2026/27 (hides itself after Jan 1, 2027) ===== -->
+<section class="section nye-sec" id="new-years" aria-labelledby="nye-h" data-until="2027-01-02T08:00:00Z">
+  <div class="wrap">
+    <div class="nye-head">
+      <p class="nye-eyebrow">New Year&rsquo;s Eve &amp; New Year&rsquo;s Day</p>
+      <h2 id="nye-h">Ring In 2027 Married.</h2>
+      <p class="nye-lede">We&rsquo;re open both holidays at our Beaverton space for small weddings and vow renewals. Say &ldquo;I do&rdquo; before midnight on December 31, or make <strong>1.1.27</strong> your anniversary date.</p>
+      <ul class="nye-hours" aria-label="Holiday hours">
+        <li><strong>Thursday, Dec 31</strong><span>9 AM&ndash;7:15 PM</span></li>
+        <li><strong>Friday, Jan 1</strong><span>12&ndash;5 PM</span></li>
+        <li><strong>Beaverton space only</strong><span>No travel on the holidays</span></li>
+      </ul>
+    </div>
+    <ul class="nye-grid" role="list">
+      <li class="nye-card">
+        <h3>Drive-Thru &ldquo;I&nbsp;Do&rdquo;</h3>
+        <p class="nye-line">Married from your car in our Beaverton lot.</p>
+        <p class="nye-price"><span class="nye-from">from</span> $175</p>
+        <p class="nye-dep">$70 deposit to book</p>
+        <a href="book.html?pkg=nye-drive-thru" class="btn btn-ghost">Book<span class="sr-only"> Drive-Thru &ldquo;I Do&rdquo; for New Year&rsquo;s Eve or New Year&rsquo;s Day</span></a>
+      </li>
+      <li class="nye-card">
+        <h3>Just the Two of Us</h3>
+        <p class="nye-line">The legal signing and pronouncement, done in about five minutes.</p>
+        <p class="nye-price"><span class="nye-from">from</span> $200</p>
+        <p class="nye-dep">$80 deposit to book</p>
+        <a href="book.html?pkg=nye-two-of-us" class="btn btn-ghost">Book<span class="sr-only"> Just the Two of Us for New Year&rsquo;s Eve or New Year&rsquo;s Day</span></a>
+      </li>
+      <li class="nye-card">
+        <h3>Vow Renewal</h3>
+        <p class="nye-line">No license needed. A short ceremony plus a mini photo session.</p>
+        <p class="nye-price"><span class="nye-from">from</span> $225</p>
+        <p class="nye-dep">$90 deposit to book</p>
+        <a href="book.html?pkg=nye-renewal" class="btn btn-ghost">Book<span class="sr-only"> a Vow Renewal for New Year&rsquo;s Eve or New Year&rsquo;s Day</span></a>
+      </li>
+      <li class="nye-card nye-card--feature">
+        <h3>The Minute Chapel</h3>
+        <p class="nye-line">A short ceremony in our decorated space, with a mini photo session.</p>
+        <p class="nye-price"><span class="nye-from">from</span> $325</p>
+        <p class="nye-dep">$130 deposit to book</p>
+        <a href="book.html?pkg=nye-minute-chapel" class="btn btn-primary">Book<span class="sr-only"> The Minute Chapel for New Year&rsquo;s Eve or New Year&rsquo;s Day</span></a>
+      </li>
+    </ul>
+    <div class="nye-notes">
+      <p><strong>Getting married? Get your license first.</strong> Oregon licenses take effect three days after they&rsquo;re issued, so apply by <strong>Monday, Dec 28</strong> for New Year&rsquo;s Eve, or by <strong>Tuesday, Dec 29</strong> for New Year&rsquo;s Day. Vow renewals don&rsquo;t need a license.</p>
+      <p>Holiday pricing applies on both days, and package combos aren&rsquo;t offered on the holidays. <a href="services.html#new-years">Holiday details and questions</a></p>
+    </div>
+  </div>
+</section>
+<script>(function(){var s=document.getElementById('new-years');if(s&&Date.now()>Date.parse(s.dataset.until))s.hidden=true;})();</script>
 
 <!-- ===== Packages ===== -->
 <section class="section packages" id="packages">
