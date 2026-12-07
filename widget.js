@@ -14,7 +14,7 @@
   var accentDeep = "#8F3F57";  // deeper rose (site --coral-deep)
   var accentSoft = "#F6D9DD";  // soft peach (site --peach-soft)
   var greeting =
-    "Hi there! I can help with our ceremony packages, little extras like cookies, cake, roses, and the Styled Backdrop, Oregon marriage licenses, and booking your moment. What would you like to know? También puedo ayudarte en español.";
+    "Hi there! I can help with our ceremony packages, little extras like the Styled Backdrop and champagne toast, Oregon marriage licenses, and booking your moment. What would you like to know? También puedo ayudarte en español.";
 
   var messages = [];
   var sessionId =

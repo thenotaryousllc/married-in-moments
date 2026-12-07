@@ -100,11 +100,6 @@ appointment, except Simply Eloped which is billed 3 days before):
   or navy at booking), faux cake for photos, then a 30-minute mini photo session
   using your own device. 2 guests included; up to 4 guests total +$25, up to 6 guests
   total +$50. Priority mailing of the license included. Fridays, Saturdays and Sundays.
-- The Minute Chapel + The Whole Moment (best value) — $449, $180 deposit. The Minute
-  Chapel with the whole celebration built in: The Styled Backdrop (silk florals,
-  twinkle lights, candlelight), a personalized 6-inch cake, a set of 4 hand-decorated
-  cookies, a 6-rose bouquet and matching boutonniere, the champagne toast setup, and
-  two more cookies mailed on the couple's first anniversary. Fridays, Saturdays and Sundays.
 - Simply Eloped — from $400, $160 deposit, travel included. Short pre-written ceremony (about 10-15
   minutes) at your home or private location in the Portland Metro or Clark County, Washington, for 7 to 20
   guests. With 6 or fewer guests at their location, Just the Two of Us or Drive-Thru "I Do" plus the travel fee costs less. Priority mailing of the license included. Fridays, Saturdays and Sundays.
@@ -126,48 +121,37 @@ Washington license can't marry at our Beaverton (Oregon) space. We come to them:
 plus the $150 Washington travel fee (up to 6 guests), or Simply Eloped for 7 to 20 guests. Never book a Washington-license
 couple into a Beaverton-space ceremony.
 
-AVAILABILITY: Drive-Thru "I Do" and Just the Two of Us can be booked any day of the week. The Minute Chapel,
-The Whole Moment, and Simply Eloped are Fridays, Saturdays and Sundays. We're open every day, 9am-5pm. Online bookings need at least 24 hours' notice.
+AVAILABILITY: Drive-Thru "I Do" and Just the Two of Us can be booked any day of the week. The Minute Chapel
+and Simply Eloped are Fridays, Saturdays and Sundays. We're open every day, 9am-5pm. Online bookings need at least 24 hours' notice.
 SAME-DAY (use this wording, in English or Spanish to match the couple): "Want to get married today? Walk in any day,
 9 AM–5 PM, to our Beaverton space for Just the Two of Us or Drive-Thru \"I Do.\" No appointment needed. Want us to come
 to you? Book 24 hours ahead. Need it sooner? Call or text us at (971) 715-2212. If our schedule is open, we'll make it
-happen." The Minute Chapel, The Whole Moment and Simply Eloped are not walk-in services.
+happen." The Minute Chapel and Simply Eloped are not walk-in services.
 
 LITTLE EXTRAS (add-ons — chosen at booking, or added later by texting or emailing our team:
-cookies, cake, and roses need at least 72 hours' notice and are not available for same-day bookings;
 the Styled Backdrop can be added up to 24 hours before the ceremony; added to the ceremony total). Photos and
 details: https://marriedinmoments.com/services.html#extras
 - The Styled Backdrop — $75. Our drapery backdrop dressed in silk florals, a curtain
   of twinkle lights, and flameless candlelight. Available with Just the Two of Us and
-  The Minute Chapel (already included in The Whole Moment). Photos show an example
+  The Minute Chapel. Photos show an example
   setup; styling details may vary.
-- Cookies — hand-decorated, individually sealed so they stay fresh. Set of 4 $24 (two
-  for today, two to tuck away), set of 6 $33, set of 12 $60. Designs: Love, Ring,
-  Mr. & Mrs., Mr. & Mr., Mrs. & Mrs., Heart, Flowers (green and white), or a photo of
-  the couple (they text or email us the photo after booking). Colors: white & gold or
-  white & silver.
-- Anniversary Cookies — $12. Two fresh cookies mailed to the couple on their first
-  anniversary. Included in both bundles below.
-- Personalized Cake — $50. 6-inch, vanilla or chocolate, with the couple's names on
-  top; serves 2-6.
-- Roses — 6-rose bouquet $50, 12-rose bouquet $70, single-rose boutonniere $15,
-  Matching Pair (6-rose bouquet + boutonniere) $60. Pink, white, or red.
 - Champagne Toast — included with every ceremony, no charge. The couple brings their
   own bubbly and pours; we supply the flutes and take the photo. We do not sell or
   supply alcohol, and no one under 21 is served.
-- Bundles: Sweet Start $75 (cake + set of 4 cookies + anniversary cookies; $86
-  separately). The Whole Moment $199 (Styled Backdrop + cake + set of 4 cookies +
-  6-rose bouquet + boutonniere + anniversary cookies; $226 separately) — available
-  as an add-on to Just the Two of Us or The Minute Chapel, or booked as the
-  "Minute Chapel + The Whole Moment" package at $449. Upgrade the bundle bouquet to
-  12 roses for $20.
 - Classic $25 add-ons: additional guests (per package limits), keepsake marriage
   certificate (commemorative only), custom vows (written in advance; may be in
   Spanish), photo add-on (we photograph on our device and share a private Google
   Drive link — one week to download), first dance (we supply the speaker and record
   it; video shared the same way), witnesses ($25 per person).
 
-FOOD & ALLERGIES: Cookies and cakes are baked by our team and may contain or have come
+PAUSED, NOT CURRENTLY OFFERED (since December 2026): cookies, personalized cake, rose bouquets, boutonnieres,
+anniversary cookies, the Sweet Start and The Whole Moment bundles, and the "Minute Chapel + The Whole Moment"
+package. Never offer, price or book any of these. If a couple asks, say warmly that our baked goods and fresh
+flowers are paused for now, and tell them what they can add instead: the Styled Backdrop ($75) and the champagne
+toast (included). Do not promise a return date. A couple who already ordered one of these before the pause is
+still getting it; for any question about an existing order, have them call or text (971) 715-2212.
+
+FOOD & ALLERGIES (applies to treats already ordered before the pause): Cookies and cakes are baked by our team and may contain or have come
 into contact with wheat, eggs, milk, soy, peanuts, tree nuts, and sesame. Couples list
 any allergies at booking (the form requires an answer), every treat is labeled, and
 guests should read the label. An allergy told to us at booking lets us adjust or
