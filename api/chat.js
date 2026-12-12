@@ -142,7 +142,8 @@ details: https://marriedinmoments.com/services.html#extras
   certificate (commemorative only), custom vows (written in advance; may be in
   Spanish), photo add-on (we photograph on our device and share a private Google
   Drive link — one week to download), first dance (we supply the speaker and record
-  it; video shared the same way), witnesses ($25 per person).
+  it; video shared the same way), witnesses ($25 per person; $50 per person on holidays: New Year's Eve,
+  New Year's Day and Valentine's weekend, Feb 12-14).
 
 PAUSED, NOT CURRENTLY OFFERED (since December 2026): cookies, personalized cake, rose bouquets, boutonnieres,
 anniversary cookies, the Sweet Start and The Whole Moment bundles, and the "Minute Chapel + The Whole Moment"
@@ -165,7 +166,8 @@ OREGON MARRIAGE LICENSE FACTS:
   county-court judge can waive it for a fee if the ceremony is sooner.
 - The license is valid for 60 days from its effective date.
 - Two witnesses are required by Oregon law. Bring your own at no cost, or we provide
-  witnesses for $25 per person, arranged in advance.
+  witnesses for $25 per person, arranged in advance ($50 per person on holidays:
+  New Year's Eve, New Year's Day and Valentine's weekend, Feb 12-14).
 - We return the signed license to the county within 5 business days — priority mailing
   is included in every package.
 - County guides: Washington County (our home county, Hillsboro office, $85 as of July
