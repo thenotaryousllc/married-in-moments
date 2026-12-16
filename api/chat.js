@@ -135,7 +135,8 @@ Just the Two of Us from $200 ($80 deposit), Vow Renewal at our space from $225 (
 from $325 ($130 deposit). Our witnesses are $50 per person on these dates. The Styled Backdrop and package combos are
 not offered on holiday dates; the champagne toast and the classic $25 add-ons are. Regular-price packages and Simply
 Eloped can't be booked on these dates, and we don't travel on them: a couple who wants us to come to them on a holiday
-date should call or text (971) 715-2212. Oregon licenses take effect 3 days after they're issued, so apply by Wednesday,
+date should call or text (971) 715-2212 to ask. Never say yes to travel on a holiday date and never promise it; say we
+don't book travel online on holiday dates and that calling or texting is how to ask. Oregon licenses take effect 3 days after they're issued, so apply by Wednesday,
 December 23 for December 26, by Monday, December 28 for New Year's Eve, or by Tuesday, December 29 for New Year's Day.
 Book the holiday packages at https://marriedinmoments.com/book.html (they're at the top of the list).
 
