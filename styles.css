@@ -1105,10 +1105,11 @@ details.extras-more > .eyebrow,details.extras-more > h3,details.extras-more > .e
 @keyframes nyeGlow{50%{text-shadow:0 0 30px rgba(255,140,190,1),0 0 80px rgba(255,90,160,.75),0 0 4px #fff}}
 .nye-lede{color:#F4ECF2;font-size:1.08rem;line-height:1.65;margin:14px auto 28px}
 .nye-lede strong{color:#FFC2D6}
-.nye-hours{list-style:none;padding:0;margin:0 auto 40px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.nye-hours{list-style:none;padding:0;margin:0 auto 28px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .nye-hours li{background:rgba(255,255,255,.07);border:1px solid rgba(255,170,200,.7);box-shadow:0 0 18px rgba(255,120,175,.25);border-radius:14px;padding:12px 22px;display:flex;flex-direction:column;min-width:200px;text-align:center}
-.nye-hours strong{font-size:1rem;color:#fff}
-.nye-hours span{font-size:.95rem;color:#FFD0DF;font-weight:700}
+.nye-hours strong,.nye-where strong{font-size:1rem;color:#fff}
+.nye-hours span,.nye-where span{font-size:.95rem;color:#FFD0DF;font-weight:700}
+.nye-where{width:fit-content;max-width:100%;margin:0 auto 28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,170,200,.7);box-shadow:0 0 18px rgba(255,120,175,.25);border-radius:14px;padding:12px 22px;display:flex;flex-direction:column;text-align:center}
 .nye-grid{list-style:none;padding:0;margin:0 auto;max-width:1140px;display:grid;gap:20px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .nye-card{position:relative;background:#fff;color:var(--ink);border-radius:18px;padding:28px 20px 24px;display:flex;flex-direction:column;text-align:center;border-top:5px solid #E86E9C;box-shadow:0 14px 40px rgba(0,0,0,.4),0 0 26px rgba(255,120,175,.18)}
 .nye-card--feature{box-shadow:0 0 0 3px #FF9EC0,0 0 34px rgba(255,120,175,.6),0 14px 40px rgba(0,0,0,.45)}
@@ -1129,7 +1130,7 @@ details.extras-more > .eyebrow,details.extras-more > h3,details.extras-more > .e
 .nye-faq details.faq-item{background:#fff;border:0;border-radius:12px;margin-bottom:10px;padding:2px 16px;color:var(--ink)}
 .nye-faq details.faq-item summary,.nye-faq details.faq-item p{color:var(--ink)}
 @media (max-width:960px){.nye-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.nye-grid{grid-template-columns:1fr;max-width:380px}.nye-hours li{min-width:0;flex:1 1 calc(50% - 6px);padding:10px 12px}.nye-hours li:last-child{flex-basis:100%}
+@media (max-width:560px){.nye-grid{grid-template-columns:1fr;max-width:380px}.nye-hours li{min-width:0;flex:1 1 calc(50% - 6px);padding:10px 12px}.nye-hours li:last-child:nth-child(odd){flex-basis:100%}
   .nye-eyebrow{font-size:.92rem;letter-spacing:.12em}.nye-eyebrow svg,.nye-st.mob-hide{display:none}.nye-st.corner{width:26px!important;height:26px!important;top:18px!important}}
 @media (prefers-reduced-motion:reduce){.nye-st,.nye-cf,.nye-big{animation:none}.nye-cf{display:none}}
 /* Book page: holiday group in the package picker */
