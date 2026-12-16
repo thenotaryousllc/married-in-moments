@@ -128,6 +128,17 @@ SAME-DAY (use this wording, in English or Spanish to match the couple): "Want to
 to you? Book 24 hours ahead. Need it sooner? Call or text us at (971) 715-2212. If our schedule is open, we'll make it
 happen." The Minute Chapel and Simply Eloped are not walk-in services.
 
+HOLIDAY DATES (holiday packages and holiday pricing; Beaverton space only): Saturday, December 26, 2026, 9 AM-5 PM
+(last ceremony start 4 PM); New Year's Eve, Thursday, December 31, 2026, 9 AM-7:15 PM; New Year's Day, Friday,
+January 1, 2027, 12-5 PM. We are closed Christmas Day. Holiday prices: Drive-Thru \"I Do\" from $175 ($70 deposit),
+Just the Two of Us from $200 ($80 deposit), Vow Renewal at our space from $225 ($90 deposit), The Minute Chapel
+from $325 ($130 deposit). Our witnesses are $50 per person on these dates. The Styled Backdrop and package combos are
+not offered on holiday dates; the champagne toast and the classic $25 add-ons are. Regular-price packages and Simply
+Eloped can't be booked on these dates, and we don't travel on them: a couple who wants us to come to them on a holiday
+date should call or text (971) 715-2212. Oregon licenses take effect 3 days after they're issued, so apply by Wednesday,
+December 23 for December 26, by Monday, December 28 for New Year's Eve, or by Tuesday, December 29 for New Year's Day.
+Book the holiday packages at https://marriedinmoments.com/book.html (they're at the top of the list).
+
 LITTLE EXTRAS (add-ons — chosen at booking, or added later by texting or emailing our team:
 the Styled Backdrop can be added up to 24 hours before the ceremony; added to the ceremony total). Photos and
 details: https://marriedinmoments.com/services.html#extras
@@ -142,7 +153,7 @@ details: https://marriedinmoments.com/services.html#extras
   certificate (commemorative only), custom vows (written in advance; may be in
   Spanish), photo add-on (we photograph on our device and share a private Google
   Drive link — one week to download), first dance (we supply the speaker and record
-  it; video shared the same way), witnesses ($25 per person; $50 per person on holidays: New Year's Eve,
+  it; video shared the same way), witnesses ($25 per person; $50 per person on holidays: December 26, 2026, New Year's Eve,
   New Year's Day and Valentine's weekend, Feb 12-14).
 
 PAUSED, NOT CURRENTLY OFFERED (since December 2026): cookies, personalized cake, rose bouquets, boutonnieres,
@@ -167,7 +178,7 @@ OREGON MARRIAGE LICENSE FACTS:
 - The license is valid for 60 days from its effective date.
 - Two witnesses are required by Oregon law. Bring your own at no cost, or we provide
   witnesses for $25 per person, arranged in advance ($50 per person on holidays:
-  New Year's Eve, New Year's Day and Valentine's weekend, Feb 12-14).
+  December 26, 2026, New Year's Eve, New Year's Day and Valentine's weekend, Feb 12-14).
 - We return the signed license to the county within 5 business days — priority mailing
   is included in every package.
 - County guides: Washington County (our home county, Hillsboro office, $85 as of July

@@ -82,8 +82,8 @@
         <div class="bk-nye-box">
         <svg class="nye-st" style="right:18px;top:14px;width:30px;height:30px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"></path></svg>
         <svg class="nye-st rs d2" style="right:60px;top:40px;width:16px;height:16px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"></path></svg>
-        <h3 class="bk-group" id="bkNyeTitle">New Year&rsquo;s Eve &amp; New Year&rsquo;s Day</h3>
-        <p class="bk-group-note" id="bkNyeNote">Thursday, Dec 31, 9 AM&ndash;7:15 PM &middot; Friday, Jan 1, 12&ndash;5 PM &middot; Beaverton space only, holiday pricing.</p>
+        <h3 class="bk-group" id="bkNyeTitle"><span data-hide-after="2026-12-27T08:00:00Z">Dec 26, </span>New Year&rsquo;s Eve &amp; New Year&rsquo;s Day</h3>
+        <p class="bk-group-note" id="bkNyeNote"><span data-hide-after="2026-12-27T08:00:00Z">Saturday, Dec 26, 9 AM&ndash;5 PM &middot; </span>Thursday, Dec 31, 9 AM&ndash;7:15 PM &middot; Friday, Jan 1, 12&ndash;5 PM &middot; Beaverton space only, holiday pricing.</p>
         <ul class="bk-list" role="list" aria-labelledby="bkNyeTitle">
           <li><button type="button" class="bk-card" data-pkg="nye-drive-thru" aria-pressed="false">
             <img src="images/drive-thru.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:58% center">
@@ -294,10 +294,10 @@ END PAUSED -->
     'drive-thru':    {id:'99724846', name:'Drive-Thru “I Do”', total:125, dep:50, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
     'simply-eloped': {id:'97102371', name:'Simply Eloped', total:400, dep:160, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'},
     'renewal':        {id:'101131849', name:'Vow Renewal', total:175, dep:70, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
-    'nye-drive-thru':    {id:'101200985', name:'Drive-Thru “I Do” (New Year’s Eve & Day)', total:175, dep:70, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
-    'nye-two-of-us':     {id:'101200949', name:'Just the Two of Us (New Year’s Eve & Day)', total:200, dep:80, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
-    'nye-renewal':       {id:'101201078', name:'Vow Renewal (New Year’s Eve & Day)', total:225, dep:90, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
-    'nye-minute-chapel': {id:'101201025', name:'The Minute Chapel (New Year’s Eve & Day)', total:325, dep:130, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'nye-drive-thru':    {id:'101200985', name:'Drive-Thru “I Do” (Holiday)', total:175, dep:70, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
+    'nye-two-of-us':     {id:'101200949', name:'Just the Two of Us (Holiday)', total:200, dep:80, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
+    'nye-renewal':       {id:'101201078', name:'Vow Renewal (Holiday)', total:225, dep:90, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'nye-minute-chapel': {id:'101201025', name:'The Minute Chapel (Holiday)', total:325, dep:130, from:true, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
     'renewal-travel': {id:'101131894', name:'Vow Renewal at Your Location', total:275, dep:110, from:true, when:'3 days before your ceremony', whenEs:'3 días antes de su ceremonia'}
   };
   var picker = document.getElementById('bkPicker'), step2 = document.getElementById('bkStep2');
@@ -344,8 +344,8 @@ END PAUSED -->
       'nye-two-of-us':['Feriado · Firma de licencia','La firma legal y la declaración, en unos cinco minutos.'],
       'nye-renewal':['Feriado · Renovación de votos · Sin licencia','Una ceremonia corta más una mini sesión de fotos. Hasta 6 invitados.'],
       'nye-minute-chapel':['Feriado · Elopement decorado','Una ceremonia corta en nuestro espacio decorado, con mini sesión de fotos.']};
-    t('bkNyeTitle', 'Víspera de Año Nuevo y Día de Año Nuevo');
-    t('bkNyeNote', 'Jueves 31 de diciembre, 9 AM–7:15 PM · Viernes 1 de enero, 12–5 PM · Solo en nuestro espacio en Beaverton, con precios de feriado.');
+    t('bkNyeTitle', '<span data-hide-after="2026-12-27T08:00:00Z">26 de diciembre, </span>Víspera de Año Nuevo y Día de Año Nuevo');
+    t('bkNyeNote', '<span data-hide-after="2026-12-27T08:00:00Z">Sábado 26 de diciembre, 9 AM–5 PM · </span>Jueves 31 de diciembre, 9 AM–7:15 PM · Viernes 1 de enero, 12–5 PM · Solo en nuestro espacio en Beaverton, con precios de feriado.');
     t('bkAllYear', 'Todos los demás días del año');
     cards.forEach(function(c){ var s = es[c.dataset.pkg]; if (!s) return;
       c.querySelector('.bk-eyebrow').textContent = s[0]; c.querySelector('.bk-line').textContent = s[1];

@@ -271,3 +271,12 @@
     }
   } catch (e) {}
 })();
+
+/* Dated copy: anything with data-hide-after="ISO date" removes itself once that moment passes (e.g. Dec 26 holiday date). */
+(function(){
+  var now = Date.now();
+  document.querySelectorAll('[data-hide-after]').forEach(function(el){
+    var t = Date.parse(el.getAttribute('data-hide-after'));
+    if (!isNaN(t) && now > t && el.parentNode) el.parentNode.removeChild(el);
+  });
+})();
