@@ -97,7 +97,7 @@ appointment, except Simply Eloped which is billed 3 days before):
   week; walk-ins welcome 9 AM–5 PM.
 - The Minute Chapel (most popular) — from $250, $100 deposit. Beaverton space ONLY; it never travels. Intimate styled elopement in
   our decorated Beaverton space: 15-minute ceremony, drapery backdrop (choose ivory
-  or navy at booking), faux cake for photos, then a 30-minute mini photo session
+  or navy at booking), then a 30-minute mini photo session
   using your own device. 2 guests included; up to 4 guests total +$25, up to 6 guests
   total +$50. Priority mailing of the license included. Fridays, Saturdays and Sundays.
 - Simply Eloped — from $400, $160 deposit, travel included. Short pre-written ceremony (about 10-15
@@ -146,9 +146,9 @@ Saturday, February 13, and Sunday, February 14, 2027, 9 AM-4:45 PM each day. We 
 Two of Us from $200 ($80 deposit), Vow Renewal at our space from $225 ($90 deposit), The Minute Chapel from $325
 ($130 deposit). BACKDROP RULE: ivory is the ONLY backdrop that weekend. Never offer, suggest or promise navy or blue
 (or any other color) for February 12-14; if a couple asks for navy, say kindly that every Valentine's ceremony is set
-in ivory, and navy is available with The Minute Chapel on other Fridays, Saturdays and Sundays. Optional: the
-Valentine's Styled Backdrop, $100, with Just the Two of Us or The Minute Chapel only (the regular $75 Styled Backdrop
-isn't offered that weekend). Our witnesses are $50 per person. Package combos, Simply Eloped and regular-price
+in ivory, and navy is available with The Minute Chapel on other Fridays, Saturdays and Sundays. The Valentine's
+Styled Backdrop is INCLUDED with The Minute Chapel that weekend (never charge or quote $100 for it on a Minute
+Chapel); Just the Two of Us can add it for $100. The regular $75 Styled Backdrop isn't offered that weekend. Our witnesses are $50 per person. Package combos, Simply Eloped and regular-price
 packages can't be booked February 12-14, and we don't travel that weekend: a couple who wants us to come to them
 should call or text (971) 715-2212 to ask. Never say yes to travel that weekend and never promise it. Oregon
 licenses take effect 3 days after they're issued: apply by Tuesday, February 9 for Friday, by Wednesday, February 10
