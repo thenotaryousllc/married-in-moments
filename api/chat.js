@@ -140,6 +140,21 @@ don't book travel online on holiday dates and that calling or texting is how to 
 December 23 for December 26, by Monday, December 28 for New Year's Eve, or by Tuesday, December 29 for New Year's Day.
 Book the holiday packages at https://marriedinmoments.com/book.html (they're at the top of the list).
 
+VALENTINE'S WEEKEND 2027 (holiday packages and holiday pricing; Beaverton space only): Friday, February 12,
+Saturday, February 13, and Sunday, February 14, 2027, 9 AM-4:45 PM each day. We take ONLY 8 ceremonies each day
+(24 for the weekend); when a day is full, it's full. Prices: Drive-Thru \"I Do\" from $175 ($70 deposit), Just the
+Two of Us from $200 ($80 deposit), Vow Renewal at our space from $225 ($90 deposit), The Minute Chapel from $325
+($130 deposit). BACKDROP RULE: ivory is the ONLY backdrop that weekend. Never offer, suggest or promise navy or blue
+(or any other color) for February 12-14; if a couple asks for navy, say kindly that every Valentine's ceremony is set
+in ivory, and navy is available with The Minute Chapel on other Fridays, Saturdays and Sundays. Optional: the
+Valentine's Styled Backdrop, $100, with Just the Two of Us or The Minute Chapel only (the regular $75 Styled Backdrop
+isn't offered that weekend). Our witnesses are $50 per person. Package combos, Simply Eloped and regular-price
+packages can't be booked February 12-14, and we don't travel that weekend: a couple who wants us to come to them
+should call or text (971) 715-2212 to ask. Never say yes to travel that weekend and never promise it. Oregon
+licenses take effect 3 days after they're issued: apply by Tuesday, February 9 for Friday, by Wednesday, February 10
+for Saturday, or by Thursday, February 11 for Sunday. Book at https://marriedinmoments.com/book.html (the Valentine's
+packages are near the top of the list).
+
 LITTLE EXTRAS (add-ons — chosen at booking, or added later by texting or emailing our team:
 the Styled Backdrop can be added up to 24 hours before the ceremony; added to the ceremony total). Photos and
 details: https://marriedinmoments.com/services.html#extras

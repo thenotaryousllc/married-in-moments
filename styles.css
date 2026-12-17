@@ -1140,3 +1140,7 @@ details.extras-more > .eyebrow,details.extras-more > h3,details.extras-more > .e
 .bk-nye-box .bk-group{margin-top:0;color:#FFC2D6;font-size:1rem;text-shadow:0 0 12px rgba(255,120,175,.6);padding-right:70px}
 .bk-nye-box .bk-group-note{color:#F4ECF2;padding-right:40px}
 .bk-nye-box .bk-list{position:relative;z-index:2}
+/* Dec 17, 2026: Valentine's weekend 2027 (reuses the holiday .nye-* look; hearts instead of stars) */
+.val-sec + .val-sec,.nye-sec + .val-sec{border-top:1px solid rgba(255,170,200,.35)}
+.val-es .nye-big{display:inline;font-size:clamp(3.6rem,9vw,6rem);margin:0}
+.val-es .btn{margin-top:4px}
