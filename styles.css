@@ -1144,3 +1144,46 @@ details.extras-more > .eyebrow,details.extras-more > h3,details.extras-more > .e
 .val-sec + .val-sec,.nye-sec + .val-sec{border-top:1px solid rgba(255,170,200,.35)}
 .val-es .nye-big{display:inline;font-size:clamp(3.6rem,9vw,6rem);margin:0}
 .val-es .btn{margin-top:4px}
+/* Dec 18, 2026: Valentine's restyle — ivory + blush (inspired by Shavon's Canva picks: blush watercolor wash,
+   soft glowing heart bokeh, deep-rose serif type). Overrides the dark NYE look for .val-sec / .bk-val-box only. */
+.val-sec{color:var(--ink);background:
+  radial-gradient(ellipse 55% 45% at 6% 8%,rgba(244,180,194,.55),transparent 70%),
+  radial-gradient(ellipse 50% 42% at 96% 92%,rgba(240,166,184,.5),transparent 72%),
+  radial-gradient(ellipse 40% 30% at 88% 12%,rgba(250,214,222,.7),transparent 70%),
+  linear-gradient(180deg,#FFFAF6 0%,#FDF0EE 45%,#FBE4E8 100%)}
+.val-sec::before{background:
+  radial-gradient(circle,rgba(255,255,255,.95) 0 1.2px,transparent 1.8px) 0 0/90px 90px,
+  radial-gradient(circle,rgba(232,150,170,.45) 0 1px,transparent 1.6px) 45px 30px/120px 120px;opacity:.8}
+.val-sec::after{top:60px;height:520px;background:radial-gradient(ellipse,rgba(255,255,255,.75),rgba(255,255,255,0) 66%)}
+.val-sec .nye-st{fill:rgba(236,150,172,.55);filter:drop-shadow(0 0 10px rgba(255,255,255,.95)) drop-shadow(0 0 18px rgba(240,160,182,.55));animation:valFloat 3.2s ease-in-out 2}
+.val-sec .nye-st.rs{fill:rgba(255,255,255,.85);filter:drop-shadow(0 0 8px rgba(236,150,172,.7))}
+@keyframes valFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-8px) scale(1.06)}}
+.val-sec .nye-eyebrow{color:var(--gold-deep);text-shadow:none}
+.val-sec .nye-eyebrow svg{stroke:var(--gold-deep)}
+.val-sec h2{color:var(--ink)}
+.val-sec .nye-big{color:#B04A66;text-shadow:0 0 18px rgba(255,255,255,1),0 0 42px rgba(240,160,182,.75);animation:none}
+.val-sec .nye-lede,.val-sec .nye-notes p{color:var(--ink)}
+.val-sec .nye-lede strong,.val-sec .nye-notes strong{color:var(--coral-deep)}
+.val-sec .nye-hours li,.val-sec .nye-where{background:rgba(255,255,255,.78);border:1px solid #E7A9B8;box-shadow:0 6px 22px rgba(200,110,135,.16)}
+.val-sec .nye-hours strong,.val-sec .nye-where strong{color:var(--ink)}
+.val-sec .nye-hours span,.val-sec .nye-where span{color:var(--gold-deep)}
+.val-sec .nye-card{border-top-color:#E7A9B8;box-shadow:0 14px 36px rgba(168,67,90,.14),0 0 0 1px rgba(231,169,184,.45)}
+.val-sec .nye-card--feature{box-shadow:0 0 0 2px #E7A9B8,0 0 30px rgba(240,160,182,.45),0 14px 36px rgba(168,67,90,.16)}
+.val-sec .nye-mini{fill:#E7A9B8}
+.val-sec .nye-card--feature .btn-primary{background:var(--peach-deep);border-color:var(--peach-deep);box-shadow:0 6px 18px rgba(168,67,90,.25)}
+.val-sec .nye-notes a,.val-sec .nye-faq a{color:var(--coral-deep)}
+.val-sec .nye-faq h3{color:var(--ink)}
+.val-sec .nye-faq details.faq-item{border:1px solid #F1C7D1}
+.val-sec + .val-sec,.nye-sec + .val-sec{border-top:1px solid #F1C7D1}
+.bk-val-box{background:radial-gradient(ellipse 60% 55% at 0% 0%,rgba(244,180,194,.55),transparent 70%),linear-gradient(160deg,#FFFAF6 0%,#FBE4E8 100%);border:1px solid #F1C7D1;box-shadow:0 8px 26px rgba(200,110,135,.16)}
+.bk-val-box .bk-group{color:var(--gold-deep);text-shadow:none}
+.bk-val-box .bk-group-note{color:var(--ink)}
+.bk-val-box .nye-st{fill:rgba(236,150,172,.6);filter:drop-shadow(0 0 8px rgba(255,255,255,.95))}
+@media (prefers-reduced-motion:reduce){.val-sec .nye-st{animation:none}}
+/* Dec 18, 2026: heart in place of the dot in "2.14" + glowing numbers (pulses 3 times like the NYE 2027, then rests) */
+.val-sec .nye-big{color:#B8476A;text-shadow:0 0 14px rgba(255,255,255,1),0 0 26px rgba(244,140,170,.85),0 0 60px rgba(236,110,150,.55);animation:valGlow 1.4s ease-in-out 3}
+@keyframes valGlow{50%{text-shadow:0 0 18px rgba(255,255,255,1),0 0 40px rgba(250,120,165,1),0 0 90px rgba(236,100,150,.8)}}
+.val-dot{display:inline-block;width:.34em;height:.34em;margin:0 .03em 0 .05em;vertical-align:.02em}
+.val-dot svg{display:block;width:100%;height:100%;fill:#D9577F;filter:drop-shadow(0 0 6px rgba(255,255,255,1)) drop-shadow(0 0 14px rgba(244,120,160,.9));animation:valBeat 1.4s ease-in-out 3}
+@keyframes valBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){.val-sec .nye-big,.val-dot svg{animation:none}}
