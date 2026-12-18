@@ -1187,3 +1187,12 @@ details.extras-more > .eyebrow,details.extras-more > h3,details.extras-more > .e
 .val-dot svg{display:block;width:100%;height:100%;fill:#D9577F;filter:drop-shadow(0 0 6px rgba(255,255,255,1)) drop-shadow(0 0 14px rgba(244,120,160,.9));animation:valBeat 1.4s ease-in-out 3}
 @keyframes valBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
 @media (prefers-reduced-motion:reduce){.val-sec .nye-big,.val-dot svg{animation:none}}
+/* Dec 18, 2026: prettier type for the Valentine's heading — script "Make" (like the Canva "you are"),
+   glowing 2♥14, and an elegant italic "Your Anniversary." All three fonts were already loaded by the site. */
+.val-sec h2{font-weight:500}
+.val-kicker{display:block;font-family:'Pinyon Script','Cormorant Garamond',Georgia,serif;font-weight:400;font-size:1.25em;line-height:1;color:var(--peach-deep);margin:0 0 -.12em}
+.val-tail{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;letter-spacing:.01em;color:var(--ink);margin-top:.06em}
+.val-sec .nye-big{font-weight:600}
+.val-sec .nye-card h3,.val-faq-h{font-weight:600}
+.val-es h2{font-style:italic;font-weight:500}
+.val-es h2 .nye-big{font-style:normal}
