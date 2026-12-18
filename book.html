@@ -108,8 +108,8 @@
         </ul>
         </div>
       </div>
-      <!-- Dec 17, 2026: Valentine's weekend 2027. 8 ceremonies a day Feb 12-14, ivory backdrop only. Removes itself after Feb 14. -->
-      <div class="bk-nye bk-val" id="bkVal" data-until="2027-02-15T08:00:00Z">
+      <!-- Dec 17, 2026: Valentine's weekend 2027. 8 ceremonies a day Feb 12-14, ivory backdrop only. Hidden until Jan 2, 2027 (direct ?pkg=val-* links still work); removes itself after Feb 14. -->
+      <div class="bk-nye bk-val" id="bkVal" data-from="2027-01-02T08:00:00Z" data-until="2027-02-15T08:00:00Z" hidden>
         <div class="bk-nye-box bk-val-box">
         <svg class="nye-st" style="right:18px;top:14px;width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
         <svg class="nye-st rs d2" style="right:58px;top:40px;width:16px;height:16px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
@@ -341,8 +341,8 @@ END PAUSED -->
   step2.hidden = true;               // JS on: hide the stock list until a package is chosen
   var nye = document.getElementById('bkNye');  // holiday group removes itself after Jan 1, 2027
   if (nye && Date.now() > Date.parse(nye.dataset.until)) { nye.parentNode.removeChild(nye); cards = picker.querySelectorAll('.bk-card'); }
-  var val = document.getElementById('bkVal');  // Valentine's group removes itself after Feb 14, 2027
-  if (val && Date.now() > Date.parse(val.dataset.until)) { val.parentNode.removeChild(val); cards = picker.querySelectorAll('.bk-card'); }
+  var val = document.getElementById('bkVal'); if (val) val.hidden = false;  // Valentine's group removes itself after Feb 14, 2027
+  if (val && (Date.now() < Date.parse(val.dataset.from) || Date.now() > Date.parse(val.dataset.until))) { val.parentNode.removeChild(val); cards = picker.querySelectorAll('.bk-card'); }
   if (!document.getElementById('bkNye') && !document.getElementById('bkVal')) { var ay = document.getElementById('bkAllYear'); if (ay) ay.hidden = true; }
   function money(n){ return '$' + n; }
   function choose(slug, focus){

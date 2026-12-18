@@ -163,7 +163,7 @@
 </section>
 
 <!-- ===== San Valentín 2027 (Dec 17, 2026). 8 ceremonias por día, 12-14 feb. Se oculta después del 14 de feb. ===== -->
-<section class="section nye-sec val-sec val-es" id="san-valentin" aria-labelledby="val-es-h" data-until="2027-02-15T08:00:00Z">
+<section class="section nye-sec val-sec val-es" id="san-valentin" aria-labelledby="val-es-h" data-from="2027-01-02T08:00:00Z" data-until="2027-02-15T08:00:00Z" hidden>
   <svg class="nye-st corner" style="left:6%;top:40px;width:36px;height:36px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg><svg class="nye-st rs d3 corner" style="right:7%;top:56px;width:44px;height:44px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
   <div class="wrap">
     <div class="nye-head">
@@ -175,7 +175,7 @@
     </div>
   </div>
 </section>
-<script>(function(){var s=document.getElementById('san-valentin');if(s&&Date.now()>Date.parse(s.dataset.until))s.hidden=true;})();</script>
+<script>(function(){var s=document.getElementById('san-valentin'),n=Date.now();if(s)s.hidden=!(n>=Date.parse(s.dataset.from)&&n<=Date.parse(s.dataset.until));})();</script>
 
 <!-- ===== Intro ===== -->
 <section class="section intro">

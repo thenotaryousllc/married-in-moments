@@ -152,8 +152,10 @@ Chapel); Just the Two of Us can add it for $100. The regular $75 Styled Backdrop
 packages can't be booked February 12-14, and we don't travel that weekend: a couple who wants us to come to them
 should call or text (971) 715-2212 to ask. Never say yes to travel that weekend and never promise it. Oregon
 licenses take effect 3 days after they're issued: apply by Tuesday, February 9 for Friday, by Wednesday, February 10
-for Saturday, or by Thursday, February 11 for Sunday. Book at https://marriedinmoments.com/book.html (the Valentine's
-packages are near the top of the list).
+for Saturday, or by Thursday, February 11 for Sunday. Until January 2, 2027 we are NOT advertising Valentine's weekend: never bring it up yourself; only answer if a couple asks.
+The Valentine's packages are hidden from the booking page until January 2, so give the direct link for the package they want:
+https://marriedinmoments.com/book.html?pkg=val-drive-thru, ?pkg=val-two-of-us, ?pkg=val-renewal or ?pkg=val-minute-chapel.
+From January 2 on, they're near the top of the list at https://marriedinmoments.com/book.html.
 
 LITTLE EXTRAS (add-ons — chosen at booking, or added later by texting or emailing our team:
 the Styled Backdrop can be added up to 24 hours before the ceremony; added to the ceremony total). Photos and

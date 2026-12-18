@@ -226,8 +226,8 @@
 </section>
 <script>(function(){var s=document.getElementById('new-years');if(s&&Date.now()>Date.parse(s.dataset.until))s.hidden=true;})();</script>
 
-<!-- ===== Valentine's weekend 2027 (Dec 17, 2026). 8 ceremonies a day Feb 12-14, ivory backdrop only. Hides itself after Feb 14, 2027 ===== -->
-<section class="section nye-sec nye-sec--page val-sec" id="valentines" aria-labelledby="val-h" data-until="2027-02-15T08:00:00Z">
+<!-- ===== Valentine's weekend 2027 (Dec 17, 2026). 8 ceremonies a day Feb 12-14, ivory backdrop only. Hidden until Jan 2, 2027 (Dec 18: too early to advertise); hides itself after Feb 14, 2027 ===== -->
+<section class="section nye-sec nye-sec--page val-sec" id="valentines" aria-labelledby="val-h" data-from="2027-01-02T08:00:00Z" data-until="2027-02-15T08:00:00Z" hidden>
   <svg class="nye-st corner" style="left:6%;top:70px;width:40px;height:40px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg><svg class="nye-st rs d2 mob-hide" style="left:15%;top:200px;width:20px;height:20px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg><svg class="nye-st d3 corner" style="right:8%;top:90px;width:50px;height:50px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg><svg class="nye-st rs mob-hide" style="right:16%;top:240px;width:22px;height:22px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg><svg class="nye-st d2 mob-hide" style="left:4%;bottom:180px;width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg><svg class="nye-st rs d3 mob-hide" style="right:5%;bottom:240px;width:32px;height:32px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
 
   <div class="wrap">
@@ -306,7 +306,7 @@
     </div>
   </div>
 </section>
-<script>(function(){var s=document.getElementById('valentines');if(s&&Date.now()>Date.parse(s.dataset.until))s.hidden=true;})();</script>
+<script>(function(){var s=document.getElementById('valentines'),n=Date.now();if(s)s.hidden=!(n>=Date.parse(s.dataset.from)&&n<=Date.parse(s.dataset.until));})();</script>
 
 <section class="section" style="background:var(--white)">
   <div class="wrap">
