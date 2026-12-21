@@ -36,3 +36,6 @@ Nine slots wired in `index.html`; add these JPGs (AI-generated in Canva):
 - `info@marriedinmoments.com` inbox
 - Wire Acuity embed + Square + lead pipeline
 - `git init`, push to GitHub, connect Vercel, point `marriedinmoments.com`
+
+## Spanish page parity (added Dec 21, 2026)
+The Spanish page (`/es` → `oficiante-de-bodas-en-espanol.html`) must match the English pages: every seasonal section (class `nye-sec`) and every price. `scripts/check-spanish-parity.js` checks this and runs before every commit (`.git/hooks/pre-commit`), so a commit that changes English prices or adds a seasonal section without the Spanish twin is blocked. Run it by hand with `node scripts/check-spanish-parity.js`. If you clone this repo fresh, reinstall the hook: `printf '#!/bin/sh\nnode scripts/check-spanish-parity.js || exit 1\n' > .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit`.
