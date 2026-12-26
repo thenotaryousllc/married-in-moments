@@ -1,3 +1,4 @@
+import { allow, politePage } from './_guard.js';
 // Married In Moments — contact form handler (Vercel serverless).
 // Pattern cloned from oregonfingerprints.com: form POST → Make webhook (emails Shavon
 // + Pushover ping) → Supabase insert → redirect back with ?sent=1.
@@ -29,6 +30,7 @@ export default async function handler(req, res) {
 
   // Honeypot: real people leave this blank.
   if (b.company_website) { done(); return; }
+  if (!(await allow(req, 'mim-contact', 6, 600))) { politePage(res, 429, 'One moment, please', 'We received several messages from you in a row. Please wait 10 minutes and try again, or call or text <a href="tel:+19717152212">(971) 715-2212</a>.'); return; }
 
   // Hard bot check: service/language must match the form's dropdowns exactly.
   // Bots that scrape the raw HTML send "Simply Eloped &mdash; $400" (with the entity

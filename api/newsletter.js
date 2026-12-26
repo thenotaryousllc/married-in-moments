@@ -1,3 +1,4 @@
+import { allow } from './_guard.js';
 // Married In Moments — newsletter signup handler (Vercel serverless).
 // Fetch-friendly JSON endpoint: saves to Supabase (upsert on email) and pings Make
 // so Shavon gets an email + Pushover heads-up.
@@ -18,6 +19,7 @@ export default async function handler(req, res) {
 
   const b = req.body || {};
   if (b.company_website) { res.status(200).json({ ok: true }); return; } // honeypot
+  if (!(await allow(req, 'mim-newsletter', 6, 600))) { res.status(429).json({ error: 'Too many tries in a row. Please wait 10 minutes.' }); return; }
 
   const email = String(b.email || '').trim().toLowerCase().slice(0, 200);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {

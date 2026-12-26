@@ -1,3 +1,4 @@
+import { allow, allowTotal, cleanMessages } from './_guard.js';
 // api/chat.js — the Married In Moments chatbot "brain". Vercel serverless function,
 // same-origin with the site. Holds the knowledge base + guardrails, calls Claude,
 // returns the answer, and logs qualified leads to Supabase (shared chatbot_leads table).
@@ -256,7 +257,13 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { messages } = req.body || {};
+    
+    const messages = cleanMessages((req.body || {}).messages);
+    if (!messages.length) { res.status(400).json({ error: "No message" }); return; }
+    if (!(await allow(req, "mim-chat", 40, 600)) || !(await allowTotal("mim-chat", 1500, 86400))) {
+      res.status(429).json({ reply: "I need a short break. Please call or text (971) 715-2212 and we'll help you directly." });
+      return;
+    }
 
     const response = await fetch("https://api.anthropic.com/v1/messages", {
       method: "POST",
