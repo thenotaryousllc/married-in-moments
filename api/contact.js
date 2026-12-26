@@ -1,3 +1,4 @@
+import { allow, politePage } from '../lib/guard.js';
 // Married In Moments — contact form handler (Vercel serverless).
 // Pattern cloned from oregonfingerprints.com: form POST → Make webhook (emails Shavon
 // + Pushover ping) → Supabase insert → redirect back with ?sent=1.
@@ -10,11 +11,11 @@
 // Spam protection (Oct 2026) — 3 layers, all fail OPEN (when unsure, the couple's inquiry is delivered):
 //   1. Honeypot (company_website) — filled = bot, dropped silently.
 //   2. Dropdown/timing checks below (bots that skip the browser).
-//   3. Vendor/SEO content filter (api/_spam.js) — matches go to Supabase public.mim_quarantine,
+//   3. Vendor/SEO content filter (lib/spam.js) — matches go to Supabase public.mim_quarantine,
 //      NOT emailed. Borderline messages get a Claude Haiku "couple or vendor?" check (ANTHROPIC_API_KEY).
-// Keyword lists live in api/_spam.js.
+// Keyword lists live in lib/spam.js.
 
-import { scoreSubmission, askHaiku } from './_spam.js';
+import { scoreSubmission, askHaiku } from '../lib/spam.js';
 
 const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -29,6 +30,7 @@ export default async function handler(req, res) {
 
   // Honeypot: real people leave this blank.
   if (b.company_website) { done(); return; }
+  if (!(await allow(req, 'mim-contact', 6, 600))) { politePage(res, 429, 'One moment, please', 'We received several messages from you in a row. Please wait 10 minutes and try again, or call or text <a href="tel:+19717152212">(971) 715-2212</a>.'); return; }
 
   // Hard bot check: service/language must match the form's dropdowns exactly.
   // Bots that scrape the raw HTML send "Simply Eloped &mdash; $400" (with the entity
