@@ -98,7 +98,7 @@ appointment, except Simply Eloped which is billed 3 days before):
   week; walk-ins welcome Monday–Friday, 9 AM–5 PM, and Saturday, 10 AM–2 PM.
 - The Minute Chapel (most popular) — from $250, $100 deposit. Beaverton space ONLY; it never travels. Intimate styled elopement in
   our decorated Beaverton space: 15-minute ceremony, drapery backdrop (choose ivory
-  or navy at booking), then a 30-minute mini photo session
+  or navy at booking), then a 15-minute mini photo session
   using your own device. 2 guests included; up to 4 guests total +$25, up to 6 guests
   total +$50. Priority mailing of the license included. Fridays, Saturdays and Sundays; Monday through
   Thursday by request only, from $275 (see WEEKDAY MINUTE CHAPEL).
