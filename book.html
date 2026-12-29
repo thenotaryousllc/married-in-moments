@@ -153,7 +153,7 @@
         </button></li>
         <li><button type="button" class="bk-card is-featured" data-pkg="minute-chapel" aria-pressed="false">
           <img src="images/couple-samesex-women.jpg" alt="" class="bk-thumb" loading="lazy">
-          <span class="bk-body"><span class="bk-eyebrow">Styled elopement &middot; Most popular</span><span class="bk-name">The Minute Chapel</span><span class="bk-line">A short, styled ceremony in our decorated Beaverton space, with a mini photo session.</span></span>
+          <span class="bk-body"><span class="bk-eyebrow">Styled elopement &middot; Most popular</span><span class="bk-name">The Minute Chapel</span><span class="bk-line">A short, styled ceremony in our decorated Beaverton space, with a mini photo session. Friday through Sunday; weekdays by request, from $275.</span></span>
           <span class="bk-price"><span class="bk-from">from</span><span class="bk-amt">$250</span><span class="bk-dep">$100 deposit</span></span>
         </button></li>
         <li><button type="button" class="bk-card" data-pkg="simply-eloped" aria-pressed="false">
@@ -319,7 +319,9 @@ END PAUSED -->
   var ES = new URLSearchParams(location.search).get('idioma') === 'es';
   var OWNER = '40142400';
   var P = {
-    'minute-chapel': {id:'97101564', name:'The Minute Chapel', total:250, dep:100, from:true,  when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
+    'minute-chapel': {id:'97101564', name:'The Minute Chapel', total:250, dep:100, from:true,  when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia',
+      note:'The Minute Chapel is offered Friday through Sunday. Need a weekday? Call or text us at <a href="tel:+19717152212" style="color:var(--gold-deep);font-weight:700;white-space:nowrap">(971) 715-2212</a>. Monday through Thursday ceremonies are by request and start at $275.',
+      noteEs:'The Minute Chapel se ofrece de viernes a domingo. ¿Necesitan un día entre semana? Llámennos o envíennos un mensaje de texto al <a href="tel:+19717152212" style="color:var(--gold-deep);font-weight:700;white-space:nowrap">(971) 715-2212</a>. Las ceremonias de lunes a jueves son con solicitud previa y cuestan desde $275.'},
     // PAUSED Dec 2026: 'whole-moment':  {id:'98092671', name:'The Minute Chapel + The Whole Moment', total:449, dep:180, from:false, when:'at the start of your ceremony', whenEs:'al inicio de su ceremonia'},
     'two-of-us':     {id:'97101286', name:'Just the Two of Us', total:150, dep:60,  from:true,  when:'at the start of your appointment', whenEs:'al inicio de su cita'},
     'drive-thru':    {id:'99724846', name:'Drive-Thru “I Do”', total:125, dep:50, from:true, when:'at the start of your appointment', whenEs:'al inicio de su cita'},
@@ -352,8 +354,8 @@ END PAUSED -->
     frame.title = (ES ? 'Calendario para ' : 'Calendar for ') + p.name;
     var bal = p.total - p.dep;
     sum.innerHTML = ES
-      ? '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (desde)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Hoy</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Saldo</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Su depósito se aplica a su total. El saldo se cobra ' + p.whenEs + '.</p>'
-      : '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (from)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Due today</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Balance</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Your deposit goes toward your total. The balance is billed ' + p.when + '.</p>';
+      ? '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (desde)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Hoy</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Saldo</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Su depósito se aplica a su total. El saldo se cobra ' + p.whenEs + '.</p>' + (p.noteEs ? '<p class="wk-note">' + p.noteEs + '</p>' : '')
+      : '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (from)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Due today</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Balance</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Your deposit goes toward your total. The balance is billed ' + p.when + '.</p>' + (p.note ? '<p class="wk-note">' + p.note + '</p>' : '');
     picker.hidden = true; step2.hidden = false;
     try { history.replaceState(null, '', location.pathname + '?' + (ES ? 'idioma=es&' : '') + 'pkg=' + slug); } catch(e){}
     try { if (window.posthog && posthog.capture) posthog.capture('package_selected', { package: slug, page: location.pathname }); } catch(e){}
@@ -371,7 +373,7 @@ END PAUSED -->
     t('bkStep1', 'Paso 1 de 2'); t('bkPickTitle', '¿Cuál ceremonia es la suya?');
     t('bkPickSub', 'Elijan una, luego su hora, y paguen su depósito. Toma unos tres minutos.');
     t('bkStep2Label', 'Paso 2 de 2'); t('bkStep2Title', 'Elijan su día y hora'); t('bkChange', 'Cambiar paquete');
-    var es = {'minute-chapel':['Elopement decorado · El más popular','Una ceremonia corta y decorada en nuestro espacio en Beaverton, con mini sesión de fotos.'],
+    var es = {'minute-chapel':['Elopement decorado · El más popular','Una ceremonia corta y decorada en nuestro espacio en Beaverton, con mini sesión de fotos. De viernes a domingo; entre semana, con solicitud previa, desde $275.'],
       // PAUSED Dec 2026: 'whole-moment':['Todo incluido · Mejor valor','La capilla decorada más pastel, galletas, rosas y el brindis con champán.'],
       'two-of-us':['Firma de licencia','¿Solo necesitan firmar la licencia? Listo en unos cinco minutos.'],
       'drive-thru':['Ceremonia en su auto','Se casan desde su auto. Ni siquiera tienen que bajarse.'],

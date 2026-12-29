@@ -969,6 +969,7 @@ main p a:not([class]), main li a:not([class]){text-decoration:underline;text-und
 .bk-summary dt{font-size:.75rem;font-weight:600;color:var(--ink-soft)}
 .bk-summary dd{margin:2px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:700;color:var(--ink)}
 .bk-summary p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+.bk-summary p.wk-note{margin-top:12px;padding-top:12px;border-top:1px solid rgba(199,110,132,.28);font-size:.95rem;color:var(--ink)}
 .bk-step2 .lang-note{margin:0 0 18px;max-width:none;text-align:left;font-size:.86rem;padding:12px 16px}
 .bk-step2 .lang-note span{font-size:.82rem!important}
 @media (max-width:600px){

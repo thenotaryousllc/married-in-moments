@@ -100,7 +100,8 @@ appointment, except Simply Eloped which is billed 3 days before):
   our decorated Beaverton space: 15-minute ceremony, drapery backdrop (choose ivory
   or navy at booking), then a 30-minute mini photo session
   using your own device. 2 guests included; up to 4 guests total +$25, up to 6 guests
-  total +$50. Priority mailing of the license included. Fridays, Saturdays and Sundays.
+  total +$50. Priority mailing of the license included. Fridays, Saturdays and Sundays; Monday through
+  Thursday by request only, from $275 (see WEEKDAY MINUTE CHAPEL).
 - Simply Eloped — from $400, $160 deposit, travel included. Short pre-written ceremony (about 10-15
   minutes) at your home or private location in the Portland Metro or Clark County, Washington, for 7 to 20
   guests. With 6 or fewer guests at their location, Just the Two of Us or Drive-Thru "I Do" plus the travel fee costs less. Priority mailing of the license included. Fridays, Saturdays and Sundays.
@@ -124,6 +125,12 @@ couple into a Beaverton-space ceremony.
 
 AVAILABILITY: Drive-Thru "I Do" and Just the Two of Us can be booked any day of the week. The Minute Chapel
 and Simply Eloped are Fridays, Saturdays and Sundays. Ceremonies are every day, 9am-5pm; the office takes walk-ins only Monday-Friday 9am-5pm and Saturday 10am-2pm. Online bookings need at least 24 hours' notice.
+WEEKDAY MINUTE CHAPEL (year round; use this wording, in English or Spanish to match the couple):
+"The Minute Chapel is offered Friday through Sunday. Need a weekday? Call or text us at (971) 715-2212. Monday through Thursday ceremonies are by request and start at $275."
+"The Minute Chapel se ofrece de viernes a domingo. ¿Necesitan un día entre semana? Llámennos o envíennos un mensaje de texto al (971) 715-2212. Las ceremonias de lunes a jueves son con solicitud previa y cuestan desde $275."
+Weekday (Monday-Thursday) Minute Chapel ceremonies can't be booked online and are never guaranteed: the couple calls or
+texts, and our team checks the schedule. The $25 weekday difference applies ONLY to The Minute Chapel; Drive-Thru "I Do"
+and Just the Two of Us cost the same every day. On holiday dates, quote the holiday price only and never add the $25.
 SAME-DAY (use this wording, in English or Spanish to match the couple): "Want to get married today? Walk in Monday–Friday,
 9 AM–5 PM, or Saturday, 10 AM–2 PM, to our Beaverton space for Just the Two of Us or Drive-Thru \"I Do.\" No appointment needed.
 Other weekend times are by appointment. Want us to come
