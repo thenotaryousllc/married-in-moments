@@ -105,6 +105,8 @@ appointment, except Simply Eloped which is billed 3 days before):
 - Simply Eloped — from $400, $160 deposit, travel included. Short pre-written ceremony (about 10-15
   minutes) at your home or private location in the Portland Metro or Clark County, Washington, for 7 to 20
   guests. With 6 or fewer guests at their location, Just the Two of Us or Drive-Thru "I Do" plus the travel fee costs less. Priority mailing of the license included. Fridays, Saturdays and Sundays.
+  CALL OR TEXT FIRST: Simply Eloped can't be booked online and is never guaranteed. The couple calls or texts
+  (971) 715-2212 with their date, city and guest count, and our team checks the schedule before confirming.
 - Vow Renewal (new) — for couples who are already married, no matter where or when they married
   (Oregon, another state or another country). A celebration of the marriage they already have, not a
   new legal marriage: no license, no witnesses, nothing filed with the county; their original marriage
