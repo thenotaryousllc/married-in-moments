@@ -244,7 +244,7 @@ END PAUSED -->
       By booking you agree to our <a href="terms.html" style="color:var(--gold-deep)">Terms &amp; Conditions</a>.
     </p>
 
-    <p class="deposit-note" style="font-size:.8rem">
+    <p class="deposit-note" id="smsNote" style="font-size:.8rem">
       By booking, you agree to receive booking confirmations, appointment reminders, and follow-up texts from Married In Moments at the number you provide. Msg &amp; data rates may apply; message frequency varies. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="terms.html#privacy" style="color:var(--gold-deep)">Privacy Policy</a> and <a href="terms.html#sms-terms" style="color:var(--gold-deep)">SMS Terms</a>.
     </p>
 
@@ -304,6 +304,7 @@ END PAUSED -->
   var wb=document.getElementById('whereBox'); if (wb){ wb.lang='es'; }
   var sd=document.getElementById('sameDay'); if (sd){ sd.lang='es'; sd.setAttribute('aria-label','Bodas el mismo d\u00eda'); }
   t('depositNote', 'Un dep&oacute;sito asegura su fecha y hora y se aplica a su total. Dep&oacute;sitos: $50 (Drive-Thru &ldquo;I Do&rdquo;), $60 (Just the Two of Us), $100 (The Minute Chapel), $160 (Simply Eloped), $70 (Vow Renewal), $110 (Vow Renewal at Your Location). El dep&oacute;sito es reembolsable o transferible con al menos 48 horas de aviso; las cancelaciones o cambios con menos de 48 horas pierden el dep&oacute;sito. Las reservas en l&iacute;nea requieren al menos 24 horas de anticipaci&oacute;n. Al reservar, aceptan nuestros <a href="terms.html" style="color:var(--gold-deep)">T&eacute;rminos y Condiciones</a> (en ingl&eacute;s).');
+  t('smsNote', 'Al reservar, aceptan recibir de Married In Moments confirmaciones de reserva, recordatorios de citas y mensajes de texto de seguimiento al n&uacute;mero que proporcionen. Pueden aplicarse tarifas de mensajes y datos; la frecuencia de los mensajes var&iacute;a. Respondan STOP para dejar de recibirlos o HELP para obtener ayuda. El consentimiento no es una condici&oacute;n de compra. Consulten nuestra <a href="terms.html#privacy" style="color:var(--gold-deep)">Pol&iacute;tica de Privacidad</a> y nuestros <a href="terms.html#sms-terms" style="color:var(--gold-deep)">T&eacute;rminos de Mensajes de Texto</a> (en ingl&eacute;s).');
   t('photoNote', 'Es posible que usemos fotos o videos de su ceremonia en nuestra publicidad, incluidos nuestro sitio web y redes sociales. &iquest;Prefieren que no lo hagamos? Escr&iacute;bannos a <a href="mailto:info@marriedinmoments.com" style="color:var(--gold-deep)">info@marriedinmoments.com</a> antes de la fecha de su ceremonia. Consulten nuestra <a href="terms.html#fotografia-video" style="color:var(--gold-deep)">pol&iacute;tica de Fotograf&iacute;a y Video en espa&ntilde;ol</a>.');
   t('idoCheck', '<div class="ic-head"><p class="eyebrow">Su lista para el &ldquo;S&iacute;, acepto&rdquo;</p><h2>Cuatro pasos y est&aacute;n casados.</h2><p>Nosotros nos encargamos de la ceremonia. Aqu&iacute; est&aacute; todo lo dem&aacute;s en una sola lista.</p></div>' +
     '<ol class="ic-list">' +
