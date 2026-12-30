@@ -109,13 +109,13 @@
         </ul>
         </div>
       </div>
-      <!-- Dec 17, 2026: Valentine's weekend 2027. 8 ceremonies a day Feb 12-14, ivory backdrop only. Hidden until Jan 2, 2027 (direct ?pkg=val-* links still work); removes itself after Feb 14. -->
+      <!-- Dec 17, 2026: Valentine's weekend 2027. No daily cap since Dec 30. Feb 12-14, ivory backdrop only. Hidden until Jan 2, 2027 (direct ?pkg=val-* links still work); removes itself after Feb 14. -->
       <div class="bk-nye bk-val" id="bkVal" data-from="2027-01-02T08:00:00Z" data-until="2027-02-15T08:00:00Z" hidden>
         <div class="bk-nye-box bk-val-box">
         <svg class="nye-st" style="right:18px;top:14px;width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
         <svg class="nye-st rs d2" style="right:58px;top:40px;width:16px;height:16px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
         <h3 class="bk-group" id="bkValTitle">Valentine&rsquo;s Weekend &middot; Feb 12&ndash;14</h3>
-        <p class="bk-group-note" id="bkValNote">Friday, Saturday &amp; Sunday, 9 AM&ndash;4:45 PM &middot; Only 8 ceremonies each day &middot; Beaverton space only, holiday pricing &middot; Ivory backdrop.</p>
+        <p class="bk-group-note" id="bkValNote">Friday, Saturday &amp; Sunday, 9 AM&ndash;4:45 PM &middot; Beaverton space only, holiday pricing &middot; Ivory backdrop.</p>
         <ul class="bk-list" role="list" aria-labelledby="bkValTitle">
           <li><button type="button" class="bk-card" data-pkg="val-drive-thru" aria-pressed="false">
             <img src="images/drive-thru.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:58% center">
@@ -436,7 +436,7 @@ END PAUSED -->
     t('bkNyeTitle', '<span data-hide-after="2026-12-27T08:00:00Z">26 de diciembre, </span>Víspera de Año Nuevo y Día de Año Nuevo');
     t('bkNyeNote', '<span data-hide-after="2026-12-27T08:00:00Z">Sábado 26 de diciembre, 9 AM–5 PM · </span>Jueves 31 de diciembre, 9 AM–7:15 PM · Viernes 1 de enero, 12–5 PM · Solo en nuestro espacio en Beaverton, con precios de feriado.');
     t('bkValTitle', 'Fin de semana de San Valentín · 12 al 14 de febrero');
-    t('bkValNote', 'Viernes, sábado y domingo, 9 AM–4:45 PM · Solo 8 ceremonias por día · Solo en nuestro espacio en Beaverton, con precios de feriado · Fondo color marfil.');
+    t('bkValNote', 'Viernes, sábado y domingo, 9 AM–4:45 PM · Solo en nuestro espacio en Beaverton, con precios de feriado · Fondo color marfil.');
     t('bkAllYear', 'Todos los demás días del año');
     cards.forEach(function(c){ var s = es[c.dataset.pkg]; if (!s) return;
       c.querySelector('.bk-eyebrow').textContent = s[0]; c.querySelector('.bk-line').textContent = s[1];

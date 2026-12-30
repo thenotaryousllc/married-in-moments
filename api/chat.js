@@ -160,8 +160,8 @@ Tell them to check the county's holiday hours before they go. Before January 1, 
 Book the holiday packages at https://marriedinmoments.com/book.html (they're at the top of the list).
 
 VALENTINE'S WEEKEND 2027 (holiday packages and holiday pricing; Beaverton space only): Friday, February 12,
-Saturday, February 13, and Sunday, February 14, 2027, 9 AM-4:45 PM each day. We take ONLY 8 ceremonies each day
-(24 for the weekend); when a day is full, it's full. Prices: Drive-Thru \"I Do\" from $175 ($70 deposit), Just the
+Saturday, February 13, and Sunday, February 14, 2027, 9 AM-4:45 PM each day. There is no set daily limit:
+never say only a certain number of ceremonies are available; the booking page shows the open times. Prices: Drive-Thru \"I Do\" from $175 ($70 deposit), Just the
 Two of Us from $200 ($80 deposit), Vow Renewal at our space from $225 ($90 deposit), The Minute Chapel from $325
 ($130 deposit). BACKDROP RULE: ivory is the ONLY backdrop that weekend. Never offer, suggest or promise navy or blue
 (or any other color) for February 12-14; if a couple asks for navy, say kindly that every Valentine's ceremony is set

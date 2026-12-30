@@ -7,9 +7,9 @@
     from: '2027-01-02T00:00:00-08:00',
     until: '2027-02-15T00:00:00-08:00',
     en: { label: "Valentine's weekend announcement", nav: "Valentine's", navHref: '/services.html#valentines',
-          lead: "Valentine's weekend, Feb 12\u201314", body: 'Ceremonies from $175. Only 8 a day.', cta: 'Grab your time', href: '/book.html#bkVal' },
+          lead: "Valentine's weekend, Feb 12\u201314", body: 'Ceremonies from $175. Three days only.', cta: 'Grab your time', href: '/book.html#bkVal' },
     es: { label: 'Anuncio del fin de semana de San Valent\u00edn', nav: 'San Valent\u00edn', navHref: '/oficiante-de-bodas-en-espanol.html#san-valentin',
-          lead: 'San Valent\u00edn, 12 al 14 de febrero', body: 'Ceremonias desde $175. Solo 8 por d\u00eda.', cta: 'Reserven su hora', href: '/book.html?idioma=es#bkVal' }
+          lead: 'San Valent\u00edn, 12 al 14 de febrero', body: 'Ceremonias desde $175. Solo tres d\u00edas.', cta: 'Reserven su hora', href: '/book.html?idioma=es#bkVal' }
   }];
   var now = Date.now(), s = null;
   SEASONS.forEach(function (x) { if (now >= Date.parse(x.from) && now < Date.parse(x.until)) s = x; });
