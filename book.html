@@ -48,7 +48,7 @@
     <div class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="services.html">Services</a>
-      <a href="service-areas.html">Areas We Serve</a>
+      <a href="gallery.html" data-nav="gallery">Gallery</a>
       <a href="book.html">Book Online</a>
       <a href="contact.html">Contact</a>
       <a href="oficiante-de-bodas-en-espanol.html" class="nav-es" lang="es">Español</a>
@@ -57,6 +57,7 @@
     <button class="nav-toggle" id="navToggle" aria-label="Menu">&#9776;</button>
   </nav>
 </header>
+<script src="/season.js"></script>
 <main id="main" tabindex="-1">
 
 <section class="page-hero has-photo">
@@ -277,6 +278,7 @@ END PAUSED -->
         <h2 class="was-h4">Explore</h2>
         <a href="index.html">Home</a>
         <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
         <a href="service-areas.html">Areas We Serve</a>
         <a href="oficiante-de-bodas-en-espanol.html" lang="es">Bodas en Español</a>
         <a href="book.html">Book Online</a>
@@ -390,6 +392,12 @@ END PAUSED -->
     sum.innerHTML = ES
       ? '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (desde)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Hoy</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Saldo</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Su depósito se aplica a su total. El saldo se cobra ' + p.whenEs + '.</p>' + (p.noteEs ? '<p class="wk-note">' + p.noteEs + '</p>' : '')
       : '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (from)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Due today</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Balance</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Your deposit goes toward your total. The balance is billed ' + p.when + '.</p>' + (p.note ? '<p class="wk-note">' + p.note + '</p>' : '');
+    }
+    // Dec 29, 2026: while a seasonal banner is on, regular packages explain why Feb 12-14 isn't on their calendar.
+    if (window.MIM_SEASON && MIM_SEASON.id === 'valentines-2027' && slug.indexOf('val-') !== 0) {
+      sum.insertAdjacentHTML('beforeend', ES
+        ? '<p class="bk-season">¿Quieren casarse del 12 al 14 de febrero? Ese fin de semana tiene precios de San Valentín. <a href="/book.html?idioma=es#bkVal">Ver los paquetes de San Valentín</a></p>'
+        : '<p class="bk-season">Want February 12, 13 or 14? That weekend has Valentine’s prices. <a href="/book.html#bkVal">See the Valentine’s packages</a></p>');
     }
     picker.hidden = true; step2.hidden = false;
     try { history.replaceState(null, '', location.pathname + '?' + (ES ? 'idioma=es&' : '') + 'pkg=' + slug); } catch(e){}
