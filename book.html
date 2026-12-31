@@ -109,13 +109,13 @@
         </ul>
         </div>
       </div>
-      <!-- Dec 17, 2026: Valentine's weekend 2027. No daily cap since Dec 30. Feb 12-14, ivory backdrop only. Hidden until Jan 2, 2027 (direct ?pkg=val-* links still work); removes itself after Feb 14. -->
+      <!-- Valentine's 2027. Dec 30, 2026: Valentine's prices on Sunday, Feb 14 ONLY; Feb 12-13 book the regular packages. Ivory backdrop only. Hidden until Jan 2, 2027 (direct ?pkg=val-* links still work); removes itself after Feb 14. -->
       <div class="bk-nye bk-val" id="bkVal" data-from="2027-01-02T08:00:00Z" data-until="2027-02-15T08:00:00Z" hidden>
         <div class="bk-nye-box bk-val-box">
         <svg class="nye-st" style="right:18px;top:14px;width:28px;height:28px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
         <svg class="nye-st rs d2" style="right:58px;top:40px;width:16px;height:16px" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.6C5.4 16.2 1.5 12.6 1.5 8.4 1.5 5.4 3.9 3 6.9 3c1.9 0 3.7 1 5.1 2.6C13.4 4 15.2 3 17.1 3c3 0 5.4 2.4 5.4 5.4 0 4.2-3.9 7.8-10.5 13.2Z"></path></svg>
-        <h3 class="bk-group" id="bkValTitle">Valentine&rsquo;s Weekend &middot; Feb 12&ndash;14</h3>
-        <p class="bk-group-note" id="bkValNote">Friday, Saturday &amp; Sunday, 9 AM&ndash;4:45 PM &middot; Beaverton space only, holiday pricing &middot; Ivory backdrop.</p>
+        <h3 class="bk-group" id="bkValTitle">Valentine&rsquo;s Day &middot; Sunday, Feb 14</h3>
+        <p class="bk-group-note" id="bkValNote">Sunday, 9 AM&ndash;4:45 PM &middot; Beaverton space only, holiday pricing &middot; Ivory backdrop. Friday, Feb 12 and Saturday, Feb 13 are at regular prices: choose from the packages below.</p>
         <ul class="bk-list" role="list" aria-labelledby="bkValTitle">
           <li><button type="button" class="bk-card" data-pkg="val-drive-thru" aria-pressed="false">
             <img src="images/drive-thru.jpg" alt="" class="bk-thumb" loading="lazy" style="object-position:58% center">
@@ -393,11 +393,11 @@ END PAUSED -->
       ? '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (desde)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Hoy</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Saldo</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Su depósito se aplica a su total. El saldo se cobra ' + p.whenEs + '.</p>' + (p.noteEs ? '<p class="wk-note">' + p.noteEs + '</p>' : '')
       : '<div class="bk-sum-name">' + p.name + '</div><dl><div><dt>' + (p.from ? 'Total (from)' : 'Total') + '</dt><dd>' + money(p.total) + '</dd></div><div class="bk-due"><dt>Due today</dt><dd>' + money(p.dep) + '</dd></div><div><dt>Balance</dt><dd>' + money(bal) + (p.from ? '+' : '') + '</dd></div></dl><p>Your deposit goes toward your total. The balance is billed ' + p.when + '.</p>' + (p.note ? '<p class="wk-note">' + p.note + '</p>' : '');
     }
-    // Dec 29, 2026: while a seasonal banner is on, regular packages explain why Feb 12-14 isn't on their calendar.
+    // Dec 29, 2026: while a seasonal banner is on, regular packages explain why Feb 14 isn't on their calendar.
     if (window.MIM_SEASON && MIM_SEASON.id === 'valentines-2027' && slug.indexOf('val-') !== 0) {
       sum.insertAdjacentHTML('beforeend', ES
-        ? '<p class="bk-season">¿Quieren casarse del 12 al 14 de febrero? Ese fin de semana tiene precios de San Valentín. <a href="/book.html?idioma=es#bkVal">Ver los paquetes de San Valentín</a></p>'
-        : '<p class="bk-season">Want February 12, 13 or 14? That weekend has Valentine’s prices. <a href="/book.html#bkVal">See the Valentine’s packages</a></p>');
+        ? '<p class="bk-season">¿Quieren casarse el 14 de febrero? Ese día tiene precios de San Valentín. El 12 y el 13 de febrero tienen nuestros precios regulares. <a href="/book.html?idioma=es#bkVal">Ver los paquetes de San Valentín</a></p>'
+        : '<p class="bk-season">Want Sunday, February 14? That day has Valentine’s prices. February 12 and 13 are at our regular prices. <a href="/book.html#bkVal">See the Valentine’s packages</a></p>');
     }
     picker.hidden = true; step2.hidden = false;
     try { history.replaceState(null, '', location.pathname + '?' + (ES ? 'idioma=es&' : '') + 'pkg=' + slug); } catch(e){}
@@ -435,8 +435,8 @@ END PAUSED -->
       'val-minute-chapel':['San Valentín · Elopement decorado','Una ceremonia corta con nuestro fondo decorado de San Valentín incluido, más una mini sesión de fotos.']};
     t('bkNyeTitle', '<span data-hide-after="2026-12-27T08:00:00Z">26 de diciembre, </span>Víspera de Año Nuevo y Día de Año Nuevo');
     t('bkNyeNote', '<span data-hide-after="2026-12-27T08:00:00Z">Sábado 26 de diciembre, 9 AM–5 PM · </span>Jueves 31 de diciembre, 9 AM–7:15 PM · Viernes 1 de enero, 12–5 PM · Solo en nuestro espacio en Beaverton, con precios de feriado.');
-    t('bkValTitle', 'Fin de semana de San Valentín · 12 al 14 de febrero');
-    t('bkValNote', 'Viernes, sábado y domingo, 9 AM–4:45 PM · Solo en nuestro espacio en Beaverton, con precios de feriado · Fondo color marfil.');
+    t('bkValTitle', 'Día de San Valentín · Domingo 14 de febrero');
+    t('bkValNote', 'Domingo, 9 AM–4:45 PM · Solo en nuestro espacio en Beaverton, con precios de feriado · Fondo color marfil. El viernes 12 y el sábado 13 de febrero tienen precios regulares: elijan uno de los paquetes de abajo.');
     t('bkAllYear', 'Todos los demás días del año');
     cards.forEach(function(c){ var s = es[c.dataset.pkg]; if (!s) return;
       c.querySelector('.bk-eyebrow').textContent = s[0]; c.querySelector('.bk-line').textContent = s[1];
